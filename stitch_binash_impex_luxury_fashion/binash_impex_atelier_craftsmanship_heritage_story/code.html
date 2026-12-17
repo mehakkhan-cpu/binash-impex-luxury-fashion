@@ -1,0 +1,612 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>BINASH IMPEX — Atelier Craftsmanship &amp; Savoir-Faire</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#281800",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-container": "#87837f",
+            "error-container": "#ffdad6",
+            "surface-container": "#efeeea",
+            "on-surface-variant": "#444748",
+            "secondary-fixed-dim": "#e0c298",
+            "inverse-on-surface": "#f2f0ed",
+            "tertiary-fixed-dim": "#cbc5c1",
+            "tertiary-fixed": "#e7e1dc",
+            "on-primary-fixed-variant": "#474646",
+            "tertiary": "#000000",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "primary": "#000000",
+            "error": "#ba1a1a",
+            "inverse-primary": "#c9c6c5",
+            "inverse-surface": "#30312e",
+            "surface-container-high": "#eae8e4",
+            "secondary-fixed": "#fedeb2",
+            "on-background": "#1b1c1a",
+            "on-primary-fixed": "#1c1b1b",
+            "primary-fixed-dim": "#c9c6c5",
+            "outline-variant": "#c4c7c7",
+            "primary-fixed": "#e5e2e1",
+            "surface-variant": "#e4e2de",
+            "outline": "#747878",
+            "surface-bright": "#fbf9f5",
+            "on-secondary-fixed-variant": "#584323",
+            "surface": "#fbf9f5",
+            "surface-dim": "#dbdad6",
+            "secondary-container": "#fedeb2",
+            "surface-container-highest": "#e4e2de",
+            "on-error": "#ffffff",
+            "surface-container-low": "#f5f3ef",
+            "background": "#fbf9f5",
+            "secondary": "#725b38",
+            "on-error-container": "#93000a",
+            "on-surface": "#1b1c1a",
+            "surface-tint": "#5f5e5e",
+            "tertiary-container": "#1d1b18",
+            "on-secondary-container": "#78603e",
+            "on-tertiary-fixed": "#1d1b18",
+            "on-secondary": "#ffffff",
+            "on-primary-container": "#858383",
+            "on-tertiary-fixed-variant": "#494643",
+            "primary-container": "#1c1b1b"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-xl": "4rem",
+            "space-lg": "2rem",
+            "margin-desktop": "5rem",
+            "margin-tablet": "3rem",
+            "margin": "1.5rem",
+            "space-2xl": "6rem",
+            "gutter-desktop": "2.5rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-caps-md": ["Hanken Grotesk"],
+            "title-editorial": ["Playfair Display"],
+            "body-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "display-hero-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-hero": ["Playfair Display"],
+            "body-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Playfair Display"],
+            "label-caps-sm": ["Hanken Grotesk"],
+            "label-caps-lg": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "500"}],
+            "headline-lg-mobile": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+            "label-caps-md": ["11px", {"lineHeight": "14px", "letterSpacing": "0.22em", "fontWeight": "500"}],
+            "title-editorial": ["20px", {"lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+            "body-sm": ["13px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+            "body-md": ["15px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+            "display-hero-mobile": ["44px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+            "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.015em", "fontWeight": "400"}],
+            "display-hero": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+            "body-lg": ["17px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300"}],
+            "headline-sm": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500"}],
+            "label-caps-sm": ["9px", {"lineHeight": "12px", "letterSpacing": "0.26em", "fontWeight": "600"}],
+            "label-caps-lg": ["13px", {"lineHeight": "16px", "letterSpacing": "0.18em", "fontWeight": "500"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    ::selection {
+      background-color: #1c1b1b;
+      color: #fbf9f5;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased font-body-md text-body-md selection:bg-primary selection:text-surface">
+<!-- TopNavBar (Shared Component Anchor) -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-sm border-b border-outline-variant/30 dark:border-outline/20">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
+<!-- Brand Logo / Wordmark Anchor -->
+<a class="flex items-center space-x-3 group" href="index.html">
+<img alt="BINASH IMPEX" class="h-6 md:h-7 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80" src="https://lh3.googleusercontent.com/aida/ALJJyrD-zqzbxZG43oIlt8WUydUQH0YAK7ZW9RAhk103ZttGCclH2f_Td-J03mOyUzC-SsmpCPF3RQ5p2URSAiWCKE_n2kR0mHAAjpwOxi-_qPstmPMHC_HFrQ_2dQkhZ8amWA7_KKQnSQIObCP2vd5X-kCBR7IlvviHP-iDYMXld6IYreNhleqG2FuEYMZVMw7EqlUU3LBEXEpeAD4XzenMeOJECT4fwkNaF1JUPDDktkua2w">
+</a>
+<!-- Desktop Nav Links (Active state determined by page context: "Our Craft") -->
+<nav class="hidden md:flex items-center space-x-8 lg:space-x-12"><a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md hover:tracking-[0.26em]" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md hover:tracking-[0.26em]" href="index.html#collections">Collections</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md hover:tracking-[0.26em]" href="index.html#men">Men</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md hover:tracking-[0.26em]" href="index.html#women">Women</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md hover:tracking-[0.26em]" href="#appointment">About Us</a>
+<a class="text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 tracking-[0.22em] uppercase font-label-caps-md text-label-caps-md" href="craft.html">Our Craft</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md hover:tracking-[0.26em]" href="#appointment">Contact</a></nav>
+<!-- Trailing Primary Action & Icon Actions -->
+<div class="flex items-center space-x-5 lg:space-x-8">
+<a class="hidden xl:inline-block font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] text-primary dark:text-inverse-primary hover:text-secondary transition-colors duration-200 border-b border-outline-variant pb-0.5" href="#appointment">
+          Private Client
+        </a>
+<div class="flex items-center space-x-4 text-primary dark:text-inverse-primary">
+<button aria-label="Currency" class="p-1 hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-[19px]" data-icon="payments">payments</span>
+</button>
+<button aria-label="Search" class="p-1 hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-[19px]" data-icon="search">search</span>
+</button>
+<button aria-label="Account" class="p-1 hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-[19px]" data-icon="person">person</span>
+</button>
+<button aria-label="Bag" class="p-1 hover:text-secondary transition-colors relative">
+<span class="material-symbols-outlined text-[19px]" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 w-1.5 h-1.5 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Editorial Storytelling Hero Section -->
+<section class="relative w-full border-b border-outline-variant/30">
+<div class="max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-2xl">
+<!-- Header Monogram & Sub-label -->
+<div class="flex items-center space-x-4 mb-space-md">
+<span class="w-8 h-[1px] bg-secondary"></span>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">MAISON ARCHIVE &amp; SAVOIR-FAIRE</span>
+</div>
+<!-- Asymmetric Broadside Header -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end mb-space-xl">
+<div class="lg:col-span-8">
+<h1 class="font-display-hero text-display-hero-mobile lg:text-display-hero text-primary tracking-tight font-normal leading-[1.08]">
+              Sartorial Alchemy:<br>
+<span class="italic font-normal">The Hands That Shape Immortality</span>
+</h1>
+</div>
+<div class="lg:col-span-4 pb-2">
+<p class="font-body-lg text-body-lg text-on-surface-variant font-light border-l border-outline-variant/40 pl-6 leading-relaxed">
+              For over three decades, BINASH IMPEX has stood at the crossroads of ancestral European tailoring traditions and architectural modernity. Every stitch is a covenant between patient master artisans and the rarest natural fibers on earth.
+            </p>
+</div>
+</div>
+<!-- Grand Monograph Visual Anchor -->
+<div class="relative w-full overflow-hidden bg-surface-container-low border border-outline-variant/30 group">
+<div class="aspect-[16/9] lg:aspect-[21/9] w-full relative overflow-hidden">
+<img alt="Master tailor hands hand-stitching with silk thread in the Biella atelier" class="w-full h-full object-cover object-center filter grayscale-[15%] transition-transform duration-1000 group-hover:scale-[1.01]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvXsZxUC7K4KAPv-0uw7x6lIcxu37HJ3YSoQSBlQrBmb4_0aPEUuBxntdgmONpx4AbrtYxhk3udUplDvDwOG3-90Ovl0PxOjN6obW9j04iOcc7SSZMQBouB1Qmp9V372zVbSTdkyC77I2qSBv2vEaS-SQAOb1H7y-_d-dd_6fev2nCADRV676RJP0RxeK-Ai98hh3hfdgu82xCWBO0Y0f4UhyQHKkrOcN8Cb-fHPam">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent"></div>
+</div>
+<!-- Monograph Inset Plaque -->
+<div class="absolute bottom-6 left-6 lg:bottom-10 lg:left-10 bg-surface/95 backdrop-blur-md p-6 border border-outline-variant/40 max-w-sm hidden sm:block">
+<p class="font-label-caps-sm text-label-caps-sm uppercase text-secondary tracking-[0.26em] mb-1">ATELIER ARCHIVE NO. 841</p>
+<p class="font-title-editorial text-title-editorial text-primary mb-2">Basting the Floating Canvas</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Biella Atelier, Piedmont. Silk-thread pick stitching applied without structural tension to guarantee organic anatomical drape.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1: The Four Pillars of BINASH Savoir-Faire -->
+<section class="w-full bg-surface-container-low/40 border-b border-outline-variant/30 py-space-2xl">
+<div class="max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl pb-space-sm border-b border-outline-variant/20">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">THE FOUNDATIONS</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-1">The Four Pillars of BINASH Savoir-Faire</h2>
+</div>
+<p class="font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] text-on-surface-variant mt-4 md:mt-0">
+            Uncompromising Standards of Handcraft
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-gutter-desktop">
+<!-- Pillar 01 -->
+<div class="border-t border-outline-variant/40 pt-8 flex flex-col justify-between h-full group hover:border-primary transition-colors duration-300">
+<div>
+<span class="font-headline-md text-headline-md text-secondary/60 font-light block mb-4">01</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-3">Pure Floating Horsehair Canvasing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant font-light leading-relaxed">
+                Zero synthetic fusing or industrial adhesives. Each jacket core is constructed with multi-layered Mongolian horsehair canvas that breathes and sculpts organically to the wearer's anatomy over decades of wear.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-outline-variant/20 flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">Construction</span>
+<span class="font-label-caps-sm text-label-caps-sm">Full Chest Piece</span>
+</div>
+</div>
+<!-- Pillar 02 -->
+<div class="border-t border-outline-variant/40 pt-8 flex flex-col justify-between h-full group hover:border-primary transition-colors duration-300">
+<div>
+<span class="font-headline-md text-headline-md text-secondary/60 font-light block mb-4">02</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-3">Noble Fiber Curation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant font-light leading-relaxed">
+                Unblended Grade-A Mongolian cashmere, Super 160s–180s Saxon worsted wools, and mulberry jacquards woven exclusively on heritage shuttle looms in Como. Only top-tier micron tolerances pass our selection guild.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-outline-variant/20 flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">Fiber Grade</span>
+<span class="font-label-caps-sm text-label-caps-sm">13.5 Micron</span>
+</div>
+</div>
+<!-- Pillar 03 -->
+<div class="border-t border-outline-variant/40 pt-8 flex flex-col justify-between h-full group hover:border-primary transition-colors duration-300">
+<div>
+<span class="font-headline-md text-headline-md text-secondary/60 font-light block mb-4">03</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-3">48 Hours of Manual Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant font-light leading-relaxed">
+                Each bespoke archival overcoat undergoes 18 distinct intermediate pressing stages using heavy cast-iron dry irons and demands upwards of 3,200 hand-sewn stitches by accredited master tailors.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-outline-variant/20 flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">Assembly</span>
+<span class="font-label-caps-sm text-label-caps-sm">3,200 Hand Stitches</span>
+</div>
+</div>
+<!-- Pillar 04 -->
+<div class="border-t border-outline-variant/40 pt-8 flex flex-col justify-between h-full group hover:border-primary transition-colors duration-300">
+<div>
+<span class="font-headline-md text-headline-md text-secondary/60 font-light block mb-4">04</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-3">Archival Provenance Ledger</h3>
+<p class="font-body-md text-body-md text-on-surface-variant font-light leading-relaxed">
+                Every bespoke and limited ready-to-wear commission is inscribed into the Maison Hand Ledger in Biella. Accompanied by lifetime complimentary maintenance, hand-brushing, and restorative steaming.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-outline-variant/20 flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">Longevity</span>
+<span class="font-label-caps-sm text-label-caps-sm">Perpetual Care</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: The Anatomy of a Masterpiece (Editorial Specimen & Callouts) -->
+<section class="w-full border-b border-outline-variant/30 py-space-2xl bg-surface">
+<div class="max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">EXEMPLAR ARCHIVAL SPECIMEN</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-2">The Anatomy of a Masterpiece</h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light mt-3">
+            An architectural deconstruction of the Binash Impex Double-Breasted Cashmere Greatcoat.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left Callouts -->
+<div class="lg:col-span-3 space-y-12 order-2 lg:order-1">
+<div class="border-l-2 border-primary/20 hover:border-primary transition-colors pl-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-1">01 / ARCHITECTURAL COLLAR</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mb-2">Hand-Rolled Lapel Roll</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Pad-stitched by hand with delicate tension gradations, allowing the lapel to roll gracefully over the chest without a rigid ironed crease.
+              </p>
+</div>
+<div class="border-l-2 border-primary/20 hover:border-primary transition-colors pl-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-1">02 / SARTORIAL SIGNATURE</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mb-2">Milanese Buttonhole</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Known in Italy as the <em>asola lucida</em>. Crafted around a silk gimp core using unbroken silk thread; takes 45 minutes for a single aperture.
+              </p>
+</div>
+</div>
+<!-- Center Garment Focus -->
+<div class="lg:col-span-6 order-1 lg:order-2">
+<div class="relative max-w-md mx-auto p-4 border border-outline-variant/30 bg-surface-container-low">
+<div class="aspect-[3/4] overflow-hidden relative">
+<img alt="High luxury fashion product photography of an archival double-breasted charcoal cashmere coat on an invisible ghost mannequin or minimalist brass stand, dramatic luxury studio lighting, rich soft cashmere texture visible, peak silk lapels, horn buttons, pure quiet luxury editorial look" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxpK9tgj-_7yI9YpqPu6GOsQuRJwdQ-4u4cmdUGbh9yhdpBu4PKGAne7OfJtizn6GxyW7hXwLX-bf6bRpo0xejj75NIgC7l9_Ki4LlUNt89tOV_AFJYWsw1PN-MTxRMKKLZ9maZ5ogQU7EubTfdAqw3nblZXYarkBbyhBvsQuJVsGP8UJ6bOjb0nuIMCucyu1pmG8S-asD6UqNeny5Jswp0Gokf7vhX8WSD_xs_SwV">
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-on-surface-variant">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">SPECIMEN N° DB-1994</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">PURE CASHMERE 580G</span>
+</div>
+<div class="mt-4 pt-4 border-t border-outline-variant/20 text-center">
+<a class="inline-block w-full bg-primary hover:bg-tertiary-container text-surface hover:text-white px-6 py-3 font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] transition-colors duration-200" href="product-detail.html">
+View Archival Product Details
+</a>
+</div></div>
+</div>
+<!-- Right Callouts -->
+<div class="lg:col-span-3 space-y-12 order-3">
+<div class="border-l-2 border-primary/20 hover:border-primary transition-colors pl-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-1">03 / ORGANIC FASTENING</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mb-2">Engraved Buffalo Horn</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Hand-turned water buffalo horn buttons displaying distinct natural striations, tethered via silk thread wrapped in a protective fabric neck shank.
+              </p>
+</div>
+<div class="border-l-2 border-primary/20 hover:border-primary transition-colors pl-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-1">04 / INTERNAL COMFORT</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mb-2">Cupro Bemberg Lining</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Breathable, anti-static continuous filament cupro harvested from cotton linter, yielding effortless gliding over bespoke knitwear or formal shirts.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Historic Mills & Provenance Partners -->
+<section class="w-full bg-surface-container-low border-b border-outline-variant/30 py-space-2xl">
+<div class="max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop">
+<div class="max-w-xl mb-space-xl">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">RAW NOBILITY &amp; GEOGRAPHY</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-1">Historic Mills &amp; Provenance Partners</h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light mt-3">
+            We partner exclusively with multi-generational European spinning mills that utilize mineral-rich mountain spring water and unhurried mechanical carding.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-gutter-desktop">
+<!-- Mill 1 -->
+<div class="bg-surface border border-outline-variant/30 p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">Piedmont, Italy</span>
+<span class="material-symbols-outlined text-outline" data-icon="explore">explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Biella Alpine Wool &amp; Cashmere</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-6">
+                Nestled at the foothills of the Italian Alps, Biella’s glacial river waters possess near-zero calcium content, washing virgin fibers to unprecedented suppleness without harsh chemicals.
+              </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/20">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-primary">Key Output: Super 180s Worsted &amp; Double Cashmere</span>
+</div>
+</div>
+<!-- Mill 2 -->
+<div class="bg-surface border border-outline-variant/30 p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">Lombardy, Italy</span>
+<span class="material-symbols-outlined text-outline" data-icon="explore">explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Lake Como Mulberry Silks</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-6">
+                Renowned for Jacquard weaving since the Renaissance, our silk partners weave custom BINASH archival crest linings and lapel facings on preserved 1950s shuttle machinery.
+              </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/20">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-primary">Key Output: Mulberry Jacquard &amp; Heavy Ottoman</span>
+</div>
+</div>
+<!-- Mill 3 -->
+<div class="bg-surface border border-outline-variant/30 p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-6">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">Scottish Borders</span>
+<span class="material-symbols-outlined text-outline" data-icon="explore">explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Tweed &amp; Undyed Cheviot</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-6">
+                Crafted using wool sourced exclusively from ethical heritage sheep farms, dyed using native botanical extractives, and carded on cast-iron frames operating since 1898.
+              </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/20">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-primary">Key Output: 650g Stormproof Overcoating Tweeds</span>
+</div>
+</div>
+</div>
+<!-- Archival Quote Strip -->
+<div class="mt-space-xl p-8 lg:p-12 border border-outline-variant/30 bg-surface flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="max-w-3xl">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-2">PROVENANCE GUARANTEE</span>
+<blockquote class="font-headline-sm text-headline-sm text-primary italic font-normal">
+              "We do not merely purchase cloth. We sponsor the continued preservation of European craft sanctuaries that would otherwise yield to industrial speed."
+            </blockquote>
+</div>
+<div class="flex-shrink-0">
+<span class="font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] text-secondary border border-secondary/40 px-4 py-2">
+              100% Traceable Origin
+            </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Meet the Master Artisans -->
+<section class="w-full border-b border-outline-variant/30 py-space-2xl bg-surface">
+<div class="max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl pb-space-sm border-b border-outline-variant/20">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">THE GUILD</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-1">Guardians of the Heritage</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant font-light max-w-md">
+            Decades of hand tactile memory cannot be automated. Meet the artisans who sculpt each Binash silhouette.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-gutter-desktop">
+<!-- Master Artisan 1 -->
+<div class="flex flex-col lg:flex-row gap-8 items-start border border-outline-variant/30 p-8 bg-surface-container-low/20">
+<div class="w-full lg:w-48 aspect-[4/5] bg-surface-container flex-shrink-0 border border-outline-variant/40 overflow-hidden">
+<img class="w-full h-full object-cover filter grayscale contrast-110" data-alt="Monochrome formal editorial portrait of an elderly Italian Master Tailor in his late sixties wearing a bespoke dark waistcoat and measuring tape around his neck, standing quietly in an authentic wooden tailoring atelier with shelves of wool bolts in soft diffused natural window light, tranquil and dignified atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcTW4fHHJh9dSPke6MK4LP-nkBmm-M9f0ynq06AbQs3JMRYLWV4mN2nlid-5bXG-WgC5oK0dQJeZHlgT5_ExHeY9v_5dfjezULB1kxVBJttj8-QNxcJf7Y62h4Dg5seaq0Aa2iZwLe6x3o1Xi5_5ttuNfLh5VxtY69LGKk_Wp91TYX6L3O2FMqaKbNWX0andkTQLOg6zFmxhuK11kPNhxDBNV-IdM6UfQkK0GKGPYO">
+</div>
+<div class="flex-1">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-1">HEAD PATTERN CUTTER — 42 YEARS ATELIER SERVICE</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Maestro Matteo Ferretti</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed mb-4">
+                Trained in the historic Neapolitan and Savile Row traditions, Maestro Ferretti cuts bespoke individual shears freehand from 28 anatomical measurements, accommodating posture asymmetries with surgical nuance.
+              </p>
+<div class="pt-4 border-t border-outline-variant/20">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-on-surface-variant">Signature: High-Armhole Architectural Armscye</span>
+</div>
+</div>
+</div>
+<!-- Master Artisan 2 -->
+<div class="flex flex-col lg:flex-row gap-8 items-start border border-outline-variant/30 p-8 bg-surface-container-low/20">
+<div class="w-full lg:w-48 aspect-[4/5] bg-surface-container flex-shrink-0 border border-outline-variant/40 overflow-hidden">
+<img class="w-full h-full object-cover filter grayscale contrast-110" data-alt="Editorial portrait of a refined female Italian Master Finisher in her fifties with hair neatly pinned, examining fine golden silk embroidery thread under an archival atelier lamp, wearing a pristine linen work smock in a warm neutral high-fashion workshop setting, serene and focused mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjclr2pDmA-Sb-4WXp6vi2ZSCtegxvlcA-ffXonINeW1Ee13ZQAzwuPhY1QtKhJ7_YJo3KsQm-wEDfJ2iAF6pdl6zhmZQr4CnGyGi6ltmW1Yxo66B1426328IMiINFh0sLm5MjUL7kBkfLp7I57GKOMR0rydPOZt2GADrHnmsD9eug8txI08VR9CuQevr8SUCLUfVBpdaeevcEyd913SEL-WF2D9__wD6a1Lg6lgYy">
+</div>
+<div class="flex-1">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-1">CHIEF EMBROIDERY &amp; FINISHER — 35 YEARS ATELIER SERVICE</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Signora Valeria Rossi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light leading-relaxed mb-4">
+                Directing the hand-finishing room, Signora Rossi personally executes the Milanese lapel buttonholes and archival monogram plaques. Her silk thread tension calibration remains an unwritten house secret.
+              </p>
+<div class="pt-4 border-t border-outline-variant/20">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-on-surface-variant">Signature: Hand-Rolled 3D Buttonhole Gimp</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Private Atelier Experience & Bespoke Commission -->
+<section class="w-full bg-surface-container-low py-space-2xl" id="appointment">
+<div class="max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop">
+<div class="border border-outline-variant/40 bg-surface p-8 lg:p-16 relative overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<div class="lg:col-span-7">
+<div class="flex items-center space-x-3 mb-4">
+<span class="w-6 h-[1px] bg-secondary"></span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">PRIVATE SARTORIAL AUDIENCE</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary tracking-tight font-normal mb-6">
+                Commission Your Bespoke Archival Garment
+              </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-light max-w-xl mb-8 leading-relaxed">
+                Step inside our private client salons in London, Milan, Geneva, or New York, or schedule our Master Cutter for an exclusive traveling atelier consultation at your residence.
+              </p>
+<!-- Global Flagship Destinations -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-outline-variant/30 mb-8">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase text-secondary tracking-[0.22em] block">Mayfair</span>
+<span class="font-body-sm text-body-sm text-primary">London, UK</span>
+</div>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase text-secondary tracking-[0.22em] block">Montenapoleone</span>
+<span class="font-body-sm text-body-sm text-primary">Milan, Italy</span>
+</div>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase text-secondary tracking-[0.22em] block">Rue du Rhône</span>
+<span class="font-body-sm text-body-sm text-primary">Geneva, Switzerland</span>
+</div>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase text-secondary tracking-[0.22em] block">Madison Ave</span>
+<span class="font-body-sm text-body-sm text-primary">New York, USA</span>
+</div>
+</div>
+<!-- Editorial CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-6">
+<button class="bg-primary hover:bg-tertiary-container text-surface hover:text-white px-8 py-4 font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] transition-colors duration-200">
+                  Request Private Appointment
+                </button>
+<button class="border border-primary text-primary hover:bg-primary hover:text-surface px-8 py-4 font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] transition-colors duration-200">
+                  Download Savoir-Faire Monograph (PDF)
+                </button>
+</div>
+</div>
+<!-- Monogram Authentication Plaque Illustration -->
+<div class="lg:col-span-5 mt-10 lg:mt-0">
+<div class="p-8 border-2 border-outline-variant/40 bg-surface-container-low/40 relative">
+<div class="border border-dashed border-outline-variant/60 p-6 text-center">
+<span class="material-symbols-outlined text-4xl text-secondary mb-3" data-icon="verified">verified</span>
+<p class="font-label-caps-sm text-label-caps-sm uppercase text-secondary tracking-[0.26em] mb-2">ATELIER SEAL OF GUARANTEE</p>
+<p class="font-headline-sm text-headline-sm text-primary mb-3">Numbered Heritage Commission</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mb-6">
+                    Each garment is hand-embossed with your personal archival commission code and protected by our archival restitution guarantee.
+                  </p>
+<div class="inline-block border-y border-outline-variant/40 py-2 px-6">
+<span class="font-label-caps-md text-label-caps-md uppercase tracking-[0.26em] text-primary">BINASH IMPEX 1994 — 2025</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component Anchor) -->
+<footer class="w-full bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant/40 dark:border-outline/30">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
+<!-- Brand & Maison Identity -->
+<div class="md:col-span-4 space-y-4">
+<a class="font-display-hero text-headline-md tracking-[0.2em] uppercase text-primary dark:text-inverse-primary block" href="index.html">
+          BINASH IMPEX
+        </a>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-tertiary-container font-light max-w-sm leading-relaxed">
+          Haute couture architecture and bespoke sartorial preservation. Dedicated to rare natural fibers, artisanal patience, and enduring quiet luxury.
+        </p>
+<div class="pt-2">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">
+            BIELLA • COMO • MAYFAIR • NEW YORK
+          </span>
+</div>
+</div>
+<!-- Links Column 1: Client Services -->
+<div class="md:col-span-3 space-y-3">
+<h5 class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-primary dark:text-inverse-primary mb-4">
+          Client Services &amp; Concierge
+        </h5>
+<ul class="space-y-2.5">
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#">Private Concierge</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#">Bespoke Appointments</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#">Global Flagships</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#">Care &amp; Provenance</a>
+</li>
+</ul>
+</div>
+<!-- Links Column 2: Maison Heritage -->
+<div class="md:col-span-3 space-y-3">
+<h5 class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-primary dark:text-inverse-primary mb-4">
+          The Atelier
+        </h5>
+<ul class="space-y-2.5"><li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="index.html">Flagship Maison</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="product-detail.html">Archival Coat Details</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#appointment">Bespoke Commission</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#">Privacy &amp; Disclosures</a>
+</li>
+<li class="">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm block" href="#">Legal Terms</a>
+</li></ul>
+</div>
+<!-- Provenance Seal -->
+<div class="md:col-span-2 flex flex-col justify-between items-start md:items-end">
+<div class="p-3 border border-outline-variant/40 text-center">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary block">EST. 1994</span>
+<span class="font-headline-sm text-headline-sm text-primary block my-1">HAUTE COUTURE</span>
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant tracking-wider">CERTIFIED</span>
+</div>
+</div>
+<!-- Copyright Bar -->
+<div class="md:col-span-12 pt-8 mt-6 border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between text-on-surface-variant dark:text-surface-dim font-label-caps-sm text-label-caps-sm tracking-wider">
+<p class="">© 2025 BINASH IMPEX HAUTE COUTURE. ALL RIGHTS RESERVED. ARCHIVAL PRESERVATION APPLIED.</p>
+<p class="mt-2 sm:mt-0 font-light">HANDCRAFTED IN ITALY &amp; SAVILE ROW</p>
+</div>
+</div>
+</footer>
+
+
+</body></html>

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us — BINASH IMPEX Haute Couture &amp; Ready-to-Wear</title>
+<!-- Google Fonts: Playfair Display (Serif) & Hanken Grotesk (Editorial Sans) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#584323",
+            "primary": "#000000",
+            "outline": "#747878",
+            "surface-container-high": "#eae8e4",
+            "on-surface-variant": "#444748",
+            "error-container": "#ffdad6",
+            "surface-container-highest": "#e4e2de",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#494643",
+            "inverse-on-surface": "#f2f0ed",
+            "outline-variant": "#c4c7c7",
+            "surface-tint": "#5f5e5e",
+            "primary-fixed-dim": "#c9c6c5",
+            "primary-fixed": "#e5e2e1",
+            "on-error": "#ffffff",
+            "secondary-fixed": "#fedeb2",
+            "on-primary-fixed": "#1c1b1b",
+            "inverse-primary": "#c9c6c5",
+            "on-background": "#1b1c1a",
+            "surface-container": "#efeeea",
+            "on-secondary": "#ffffff",
+            "on-surface": "#1b1c1a",
+            "surface-container-low": "#f5f3ef",
+            "tertiary-container": "#1d1b18",
+            "secondary-container": "#fedeb2",
+            "primary-container": "#1c1b1b",
+            "on-tertiary-container": "#87837f",
+            "tertiary-fixed": "#e7e1dc",
+            "secondary-fixed-dim": "#e0c298",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "on-primary-container": "#858383",
+            "surface-variant": "#e4e2de",
+            "on-error-container": "#93000a",
+            "background": "#fbf9f5",
+            "tertiary-fixed-dim": "#cbc5c1",
+            "surface-dim": "#dbdad6",
+            "on-primary-fixed-variant": "#474646",
+            "on-tertiary-fixed": "#1d1b18",
+            "on-secondary-fixed": "#281800",
+            "surface": "#fbf9f5",
+            "surface-bright": "#fbf9f5",
+            "inverse-surface": "#30312e",
+            "tertiary": "#000000",
+            "on-secondary-container": "#78603e",
+            "secondary": "#725b38"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-2xl": "6rem",
+            "space-sm": "0.5rem",
+            "gutter-desktop": "2.5rem",
+            "space-xl": "4rem",
+            "margin-tablet": "3rem",
+            "space-md": "1rem",
+            "margin-desktop": "5rem",
+            "space-lg": "2rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Hanken Grotesk"],
+            "label-caps-md": ["Hanken Grotesk"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Hanken Grotesk"],
+            "display-hero": ["Playfair Display"],
+            "display-hero-mobile": ["Playfair Display"],
+            "label-caps-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Playfair Display"],
+            "label-caps-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-lg": ["Playfair Display"],
+            "title-editorial": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-caps-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.22em", "fontWeight": "500" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-lg": ["17px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300" }],
+            "display-hero": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "display-hero-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-caps-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.18em", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-caps-sm": ["9px", { "lineHeight": "12px", "letterSpacing": "0.26em", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "title-editorial": ["20px", { "lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none !important;
+      box-shadow: none !important;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Global Editorial Bar -->
+<aside class="w-full bg-surface-container-low border-b border-outline-variant/30 text-on-surface-variant py-1.5 px-margin-tablet lg:px-margin-desktop text-center">
+<div class="max-w-[1920px] mx-auto flex items-center justify-between font-label-caps-sm text-label-caps-sm uppercase tracking-[0.24em]">
+<span class="hidden md:inline-flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-secondary inline-block"></span>
+        Sartorial Atelier &amp; Private Salon Services — Lahore · Islamabad · London
+      </span>
+<span class="mx-auto md:mx-0">Complimentary White-Glove Domestic Courier on all Orders</span>
+<span class="hidden md:inline-block font-medium text-primary">PKR Direct Settlement</span>
+</div>
+</aside>
+<!-- Header / Navigation Bar -->
+<header class="w-full bg-surface/95 backdrop-blur-sm sticky top-0 z-50 border-b border-outline-variant/30">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
+<!-- Brand Logo Anchor -->
+<a class="flex items-center gap-3 group focus:outline-none" href="#">
+<img alt="BINASH IMPEX luxury fashion house vector wordmark with refined serif typography and subtle haute couture subtext 'HAUTE COUTURE &amp; READY-TO-WEAR'" class="h-8 md:h-10 w-auto object-contain transition-opacity duration-300 group-hover:opacity-85" src="https://lh3.googleusercontent.com/aida/ALJJyrD-zqzbxZG43oIlt8WUydUQH0YAK7ZW9RAhk103ZttGCclH2f_Td-J03mOyUzC-SsmpCPF3RQ5p2URSAiWCKE_n2kR0mHAAjpwOxi-_qPstmPMHC_HFrQ_2dQkhZ8amWA7_KKQnSQIObCP2vd5X-kCBR7IlvviHP-iDYMXld6IYreNhleqG2FuEYMZVMw7EqlUU3LBEXEpeAD4XzenMeOJECT4fwkNaF1JUPDDktkua2w"/>
+</a>
+<!-- 4 Core Navigation Links (Exact requirement) -->
+<nav class="hidden lg:flex items-center space-x-10">
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#">
+          Home
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#">
+          Collections
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#">
+          About Us
+        </a>
+<a class="text-primary border-b border-primary pb-1 tracking-[0.22em] uppercase font-label-caps-md text-label-caps-md" href="#">
+          Contact Us
+        </a>
+</nav>
+<!-- Currency & Trailing VIP Actions -->
+<div class="flex items-center space-x-6 md:space-x-7">
+<!-- Currency Indicator -->
+<div class="flex items-center space-x-1.5 text-on-surface-variant border-r border-outline-variant/50 pr-6">
+<span class="font-label-caps-md text-label-caps-md uppercase tracking-[0.18em] text-primary font-semibold">PKR</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</div>
+<!-- Trailing Action Icons -->
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="search">search</span>
+</button>
+<!-- Wishlist with Counter -->
+<a aria-label="Wishlist" class="relative text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
+<span class="absolute -top-1.5 -right-2 w-4 h-4 bg-primary text-on-primary text-[9px] font-medium flex items-center justify-center">2</span>
+</a>
+<!-- Cart with Counter -->
+<a aria-label="Cart" class="relative text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1.5 -right-2 w-4 h-4 bg-primary text-on-primary text-[9px] font-medium flex items-center justify-center">3</span>
+</a>
+<!-- Account -->
+<a aria-label="Account" class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="person">person</span>
+</a>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="w-full border-b border-outline-variant/30 bg-surface">
+<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl">
+<div class="max-w-4xl">
+<div class="flex items-center space-x-3 mb-space-sm">
+<span class="w-8 h-[1px] bg-secondary"></span>
+<p class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.28em]">
+            Private Concierge &amp; Haute Atelier
+          </p>
+</div>
+<h1 class="font-display-hero text-headline-lg-mobile md:font-display-hero md:text-display-hero text-primary tracking-tight mb-space-md">
+          Engage With the Maison.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl font-light">
+          Our private client concierges and master sartorial advisors are at your service for personal orders, bespoke appointments, and wholesale atelier inquiries.
+        </p>
+</div>
+</div>
+</section>
+<!-- Main Content: Two-Column Comprehensive Layout -->
+<main class="w-full max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-gutter-desktop">
+<!-- LEFT COLUMN: Comprehensive Contact Form -->
+<section class="lg:col-span-7 bg-surface-container-lowest p-6 md:p-10 lg:p-12 border border-outline-variant/40">
+<div class="border-b border-outline-variant/30 pb-space-md mb-space-lg flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Atelier Correspondence</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Direct communication routed to the appropriate salon division.</p>
+</div>
+<span class="hidden sm:inline-block font-label-caps-sm text-label-caps-sm text-outline uppercase tracking-[0.2em]">Ref: CON-2025</span>
+</div>
+<form class="space-y-space-lg" id="contactForm" onsubmit="event.preventDefault(); simulateSubmission();">
+<!-- Full Legal Name -->
+<div class="space-y-1.5">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.24em]" for="fullName">
+              Full Legal Name <span class="text-error">*</span>
+</label>
+<input class="w-full bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md px-4 py-3.5 transition-colors placeholder:text-outline-variant" id="fullName" name="fullName" placeholder="e.g. Tariq Mansoor Al-Hussaini" required="" type="text"/>
+</div>
+<!-- Email & Phone Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Email Address -->
+<div class="space-y-1.5">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.24em]" for="email">
+                Email Address <span class="text-error">*</span>
+</label>
+<input class="w-full bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md px-4 py-3.5 transition-colors placeholder:text-outline-variant" id="email" name="email" placeholder="patron@domain.com" required="" type="email"/>
+</div>
+<!-- Phone Number with Pakistan +92 and International Selector -->
+<div class="space-y-1.5">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.24em]" for="phone">
+                Phone Number <span class="text-error">*</span>
+</label>
+<div class="flex">
+<select class="bg-surface-container border border-r-0 border-outline-variant/60 text-primary font-label-caps-sm text-label-caps-sm px-3 py-3.5 focus:border-primary cursor-pointer tracking-wider" id="countryCode" name="countryCode">
+<option selected="" value="+92">PK +92</option>
+<option value="+44">UK +44</option>
+<option value="+971">UAE +971</option>
+<option value="+1">US +1</option>
+<option value="+33">FR +33</option>
+<option value="+39">IT +39</option>
+<option value="+966">KSA +966</option>
+</select>
+<input class="w-full bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md px-4 py-3.5 transition-colors placeholder:text-outline-variant" id="phone" name="phone" placeholder="300 1234567" required="" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Subject Selector -->
+<div class="space-y-1.5">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.24em]" for="subject">
+              Subject of Inquiry <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md px-4 py-3.5 pr-10 transition-colors cursor-pointer" id="subject" name="subject" required="">
+<option disabled="" selected="" value="">Select an inquiry specialty...</option>
+<option value="bespoke">Private Bespoke Commission</option>
+<option value="ready-to-wear">Ready-to-Wear Orders &amp; Sizing</option>
+<option value="wholesale">B2B Wholesale &amp; International Distribution</option>
+<option value="editorial">Press &amp; Editorial</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<!-- Message -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.24em]" for="message">
+                Your Message / Commission Scope <span class="text-error">*</span>
+</label>
+<span class="font-body-sm text-[11px] text-outline">Confidential Transcription</span>
+</div>
+<textarea class="w-full bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md p-4 transition-colors placeholder:text-outline-variant resize-y" id="message" name="message" placeholder="Detail your bespoke tailoring requirements, garment dimensions, or order queries..." required="" rows="5"></textarea>
+</div>
+<!-- WhatsApp Callback Checkbox -->
+<div class="pt-2">
+<label class="flex items-start space-x-3 cursor-pointer group">
+<input class="mt-0.5 rounded-none border border-outline focus:ring-0 text-primary w-4 h-4 checked:bg-primary" name="whatsapp_callback" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-primary transition-colors">
+                Request confidential atelier consultation callback via WhatsApp
+              </span>
+</label>
+</div>
+<!-- Action & Notes -->
+<div class="pt-4 border-t border-outline-variant/30 space-y-4">
+<button class="w-full bg-primary text-on-primary py-4 px-8 font-label-caps-md text-label-caps-md uppercase tracking-[0.24em] transition-all duration-300 hover:bg-tertiary-container hover:tracking-[0.28em] flex items-center justify-center space-x-3" id="submitBtn" type="submit">
+<span>Transmit Message to Concierge</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<div class="flex items-center justify-between pt-1">
+<p class="font-body-sm text-body-sm text-outline flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+                Complimentary response guaranteed within 4 operational hours.
+              </p>
+<span class="font-label-caps-sm text-[10px] text-outline uppercase tracking-wider hidden sm:inline">256-Bit SSL Encrypted</span>
+</div>
+</div>
+</form>
+<div class="hidden mt-6 p-4 bg-surface-container border border-secondary text-primary font-body-sm text-body-sm" id="confirmationNotice">
+<p class="font-medium">Transmission Received.</p>
+<p class="text-on-surface-variant text-[13px] mt-1">Our senior concierge has logged your dossier. An encrypted communique has been dispatched to your provided contact channel.</p>
+</div>
+</section>
+<!-- RIGHT COLUMN: Direct Concierge & Business Details -->
+<section class="lg:col-span-5 space-y-space-lg">
+<!-- VIP WhatsApp Direct Action Card -->
+<div class="bg-surface-container p-6 md:p-8 border border-outline-variant/40 relative overflow-hidden">
+<div class="flex items-center justify-between mb-4">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.24em]">Priority Protocol</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-surface text-primary border border-outline-variant/50 font-label-caps-sm text-[9px] uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-700 animate-pulse"></span>
+              Live Concierge Online
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Immediate Advisor Dispatch</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
+            For urgent tailoring appointments, immediate lookbook curations, or real-time measurements review:
+          </p>
+<a class="w-full inline-flex items-center justify-center space-x-3 bg-secondary text-on-secondary py-3.5 px-6 font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] transition-all duration-300 hover:bg-on-secondary-fixed-variant" href="https://wa.me/923000000000" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Direct WhatsApp VIP Concierge</span>
+</a>
+<p class="text-center font-label-caps-sm text-[10px] text-outline uppercase tracking-wider mt-3">
+            +92 300 0000000 / Dedicated Maison Line
+          </p>
+</div>
+<!-- Atelier & Showroom Locations -->
+<div class="bg-surface-container-lowest p-6 md:p-8 border border-outline-variant/40 space-y-6">
+<div class="border-b border-outline-variant/30 pb-3 flex items-center justify-between">
+<h3 class="font-title-editorial text-title-editorial text-primary">Private Client Salons</h3>
+<span class="material-symbols-outlined text-outline text-[20px]">storefront</span>
+</div>
+<div class="space-y-6 divide-y divide-outline-variant/20">
+<!-- Lahore Flagship -->
+<div class="pt-2">
+<div class="flex items-baseline justify-between mb-1">
+<h4 class="font-headline-sm text-[18px] text-primary">Flagship Salon &amp; Main Atelier</h4>
+<span class="font-label-caps-sm text-[9px] text-secondary uppercase tracking-widest border border-secondary/30 px-1.5">Maison Central</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Gulberg III, M.M. Alam Road</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lahore, Punjab, Pakistan</p>
+<div class="mt-2 text-outline font-label-caps-sm text-[10px] tracking-wider uppercase">Bespoke Suite · Private Fitting Lounge</div>
+</div>
+<!-- Islamabad Diplomatic Lounge -->
+<div class="pt-4">
+<div class="flex items-baseline justify-between mb-1">
+<h4 class="font-headline-sm text-[18px] text-primary">Diplomatic Lounge</h4>
+<span class="font-label-caps-sm text-[9px] text-outline uppercase tracking-widest">Salon</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">F-7 / Blue Area Diplomatic Enclave Access</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Islamabad, Federal Capital Territory, Pakistan</p>
+<div class="mt-2 text-outline font-label-caps-sm text-[10px] tracking-wider uppercase">By Prior Appointment Only</div>
+</div>
+<!-- London International Office -->
+<div class="pt-4">
+<div class="flex items-baseline justify-between mb-1">
+<h4 class="font-headline-sm text-[18px] text-primary">International Private Office</h4>
+<span class="font-label-caps-sm text-[9px] text-outline uppercase tracking-widest">UK Bureau</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Savile Row, Mayfair</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">London, W1S, United Kingdom</p>
+<div class="mt-2 text-outline font-label-caps-sm text-[10px] tracking-wider uppercase">Wholesale &amp; Overseas Trunk Shows</div>
+</div>
+</div>
+</div>
+<!-- Telephony, Dispatch & Operating Schedule -->
+<div class="bg-surface-container-low p-6 md:p-8 border border-outline-variant/40 space-y-5">
+<h4 class="font-label-caps-sm text-label-caps-sm text-primary uppercase tracking-[0.24em] border-b border-outline-variant/30 pb-2">
+            Direct Atelier Channels
+          </h4>
+<div class="space-y-4 font-body-sm text-body-sm">
+<!-- Telephone Lines -->
+<div class="flex items-start justify-between">
+<span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Telephony:</span>
+<div class="text-right">
+<a class="block text-primary hover:underline" href="tel:+924235750000">+92 (42) 3575-XXXX</a>
+<a class="block text-on-surface-variant hover:underline mt-0.5" href="tel:+923008400000">+92 300 840-XXXX</a>
+</div>
+</div>
+<!-- Direct Email Addresses -->
+<div class="flex items-start justify-between border-t border-outline-variant/20 pt-3">
+<span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Client Care:</span>
+<a class="text-primary hover:underline" href="mailto:clientcare@binashimpex.com">clientcare@binashimpex.com</a>
+</div>
+<div class="flex items-start justify-between border-t border-outline-variant/20 pt-3">
+<span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Bespoke Guild:</span>
+<a class="text-primary hover:underline" href="mailto:bespoke@binashimpex.com">bespoke@binashimpex.com</a>
+</div>
+<!-- Operational Hours -->
+<div class="flex items-start justify-between border-t border-outline-variant/20 pt-3">
+<span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Hours (PKT):</span>
+<div class="text-right text-primary font-medium">
+                Monday – Saturday<br/>
+<span class="text-on-surface-variant font-normal">10:00 AM – 8:00 PM PKT</span>
+</div>
+</div>
+<!-- Social Media Monograph Links -->
+<div class="border-t border-outline-variant/20 pt-4 flex items-center justify-between">
+<span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Publications:</span>
+<div class="flex items-center space-x-4 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+<a class="hover:text-secondary transition-colors" href="#">Instagram</a>
+<span>·</span>
+<a class="hover:text-secondary transition-colors" href="#">LinkedIn</a>
+<span>·</span>
+<a class="hover:text-secondary transition-colors" href="#">Pinterest</a>
+<span>·</span>
+<a class="hover:text-secondary transition-colors" href="#">Vogue</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Editorial Visual Interlude / Craft Aesthetic Banner -->
+<section class="w-full bg-surface-container-high border-y border-outline-variant/30 py-space-xl">
+<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-6 border border-outline-variant/40 bg-surface">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.24em] block mb-2">01 / Tailoring</span>
+<h4 class="font-headline-sm text-[20px] text-primary mb-2">Master Tailor Consultations</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Over 36 individual anatomical measurements cataloged for every bespoke silhouette commissioned in our atelier.</p>
+</div>
+<div class="p-6 border border-outline-variant/40 bg-surface">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.24em] block mb-2">02 / Sourcing</span>
+<h4 class="font-headline-sm text-[20px] text-primary mb-2">Artisanal Textile Mill Direct</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Unadulterated raw mulberry silk, combed Super 180s wool, and hand-spun cashmere sourced directly from historic European mills.</p>
+</div>
+<div class="p-6 border border-outline-variant/40 bg-surface">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.24em] block mb-2">03 / Provenance</span>
+<h4 class="font-headline-sm text-[20px] text-primary mb-2">Archival Registration</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Each individual garment bears an engraved copper thread and registered serial certificate preserved in the house ledger.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion for Discerning Patrons -->
+<section class="w-full max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-space-lg">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-2">Patron Protocols</span>
+<h2 class="font-headline-md text-headline-md text-primary">Frequently Addressed Inquiries</h2>
+<div class="w-12 h-[1px] bg-secondary mx-auto mt-4"></div>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="border border-outline-variant/40 bg-surface-container-lowest">
+<button class="w-full p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-1', 'icon-1')" type="button">
+<span class="font-title-editorial text-title-editorial text-primary pr-4">
+              How does nationwide delivery work across Pakistan?
+            </span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="icon-1">
+              add
+            </span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 border-t border-outline-variant/20" id="faq-1">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              We provide complimentary insured courier services to all major cities across Pakistan (Karachi, Lahore, Islamabad, Faisalabad, Peshawar, and Quetta). Orders can be settled seamlessly via Cash-on-Delivery (COD) or direct digital Inter-Bank Fund Transfer (IBFT) denominated in PKR. Each delivery arrives in temperature-controlled garment boxes with archival satin hangers.
+            </p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="border border-outline-variant/40 bg-surface-container-lowest">
+<button class="w-full p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-2', 'icon-2')" type="button">
+<span class="font-title-editorial text-title-editorial text-primary pr-4">
+              Do you offer international shipping?
+            </span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="icon-2">
+              add
+            </span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 border-t border-outline-variant/20" id="faq-2">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Yes. International orders are handled exclusively via DHL Express White-Glove courier with expedited transit times of 3 to 5 business days to the United Kingdom, United States, United Arab Emirates, Saudi Arabia, and greater Europe. All export packaging meets strict customs pre-clearance standards with insurance fully underwritten by the Maison.
+            </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="border border-outline-variant/40 bg-surface-container-lowest">
+<button class="w-full p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-3', 'icon-3')" type="button">
+<span class="font-title-editorial text-title-editorial text-primary pr-4">
+              Can I customize sizing or commission a bespoke garment?
+            </span>
+<span class="material-symbols-outlined text-outline transition-transform duration-300" id="icon-3">
+              add
+            </span>
+</button>
+<div class="hidden px-6 pb-6 pt-0 border-t border-outline-variant/20" id="faq-3">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Indeed. Our bespoke commission atelier operates both at our Lahore and Islamabad salons, as well as through our discrete Travelling Tailor Service for high-net-worth patrons globally. Custom fabric selections, lapel styling, monogramming, and lining treatments are personally overseen by our Master Cutter. Initial bespoke creation cycles range from 3 to 6 weeks.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Professional Luxury Footer (Shared Component Specification) -->
+<footer class="w-full bg-surface-container-low border-t border-outline-variant/40">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
+<!-- Brand & Maison Heritage -->
+<div class="md:col-span-4 space-y-4">
+<a class="inline-block" href="#">
+<img alt="BINASH IMPEX luxury fashion house vector wordmark with refined serif typography and subtle haute couture subtext 'HAUTE COUTURE &amp; READY-TO-WEAR'" class="h-8 md:h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD-zqzbxZG43oIlt8WUydUQH0YAK7ZW9RAhk103ZttGCclH2f_Td-J03mOyUzC-SsmpCPF3RQ5p2URSAiWCKE_n2kR0mHAAjpwOxi-_qPstmPMHC_HFrQ_2dQkhZ8amWA7_KKQnSQIObCP2vd5X-kCBR7IlvviHP-iDYMXld6IYreNhleqG2FuEYMZVMw7EqlUU3LBEXEpeAD4XzenMeOJECT4fwkNaF1JUPDDktkua2w"/>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mt-3">
+          Sartorial perfection and ready-to-wear excellence. Preserving haute couture craftsmanship through disciplined tailoring, noble textiles, and bespoke client attention.
+        </p>
+<div class="pt-2 text-outline font-label-caps-sm text-label-caps-sm uppercase tracking-widest">
+          Currency Settlement: <span class="text-primary font-semibold">PKR (Pakistani Rupee)</span>
+</div>
+</div>
+<!-- Exactly 4 Primary Navigation Links -->
+<div class="md:col-span-3 space-y-3">
+<p class="font-label-caps-sm text-label-caps-sm text-primary uppercase tracking-[0.24em] font-semibold">Primary Navigation</p>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Collections</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="text-primary font-medium underline underline-offset-8" href="#">Contact Us</a></li>
+</ul>
+</div>
+<!-- Atelier & Services Links -->
+<div class="md:col-span-3 space-y-3">
+<p class="font-label-caps-sm text-label-caps-sm text-primary uppercase tracking-[0.24em] font-semibold">Client Services</p>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Private Concierge</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Bespoke Appointments</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Care &amp; Provenance</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy &amp; Disclosures</a></li>
+</ul>
+</div>
+<!-- Security & Provenance Badge -->
+<div class="md:col-span-2 space-y-3">
+<p class="font-label-caps-sm text-label-caps-sm text-primary uppercase tracking-[0.24em] font-semibold">Security Protocol</p>
+<div class="p-3.5 border border-outline-variant/60 bg-surface text-center">
+<span class="material-symbols-outlined text-[24px] text-secondary">lock</span>
+<p class="font-label-caps-sm text-[9px] uppercase tracking-widest text-primary mt-1">PCI-DSS Compliant</p>
+<p class="font-body-sm text-[11px] text-outline mt-0.5">Direct Banking &amp; Encrypted Checkout</p>
+</div>
+</div>
+<!-- Sub-Footer Structural Divider -->
+<div class="md:col-span-12 border-t border-outline-variant/30 pt-8 mt-4 flex flex-col md:flex-row items-center justify-between text-outline font-label-caps-sm text-label-caps-sm">
+<p>© 2025 BINASH IMPEX HAUTE COUTURE. ALL RIGHTS RESERVED. ARCHIVAL PRESERVATION APPLIED.</p>
+<div class="flex items-center space-x-6 mt-4 md:mt-0 tracking-[0.2em] uppercase">
+<a class="hover:text-primary transition-colors" href="#">Terms of Atelier</a>
+<a class="hover:text-primary transition-colors" href="#">Ethics Registry</a>
+<a class="hover:text-primary transition-colors" href="#">Global Patents</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Light Vanilla Script for Minimal Interactivity -->
+<script>
+    function toggleFaq(contentId, iconId) {
+      const content = document.getElementById(contentId);
+      const icon = document.getElementById(iconId);
+      if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        icon.textContent = 'remove';
+        icon.classList.add('rotate-180');
+      } else {
+        content.classList.add('hidden');
+        icon.textContent = 'add';
+        icon.classList.remove('rotate-180');
+      }
+    }
+
+    function simulateSubmission() {
+      const btn = document.getElementById('submitBtn');
+      const notice = document.getElementById('confirmationNotice');
+      btn.disabled = true;
+      btn.classList.add('opacity-70');
+      btn.innerHTML = '<span>Verifying & Transmitting...</span>';
+
+      setTimeout(() => {
+        btn.innerHTML = '<span>Message Dispatched</span> <span class="material-symbols-outlined text-[18px]">done</span>';
+        notice.classList.remove('hidden');
+      }, 1000);
+    }
+  </script>
+</body></html>

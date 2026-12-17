@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BINASH IMPEX — Private Client Bespoke Salon &amp; Travelling Tailor Booking</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="assets/js/tailwind.min.js"></script>
+<!-- Tailwind Theme Configuration Verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "surface-variant": "#e4e2de",
+            "inverse-on-surface": "#f2f0ed",
+            "surface-dim": "#dbdad6",
+            "inverse-surface": "#30312e",
+            "on-background": "#1b1c1a",
+            "primary-fixed": "#e5e2e1",
+            "tertiary-container": "#1d1b18",
+            "primary-fixed-dim": "#c9c6c5",
+            "surface-container-high": "#eae8e4",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed-variant": "#494643",
+            "outline-variant": "#c4c7c7",
+            "on-tertiary-fixed": "#1d1b18",
+            "primary-container": "#1c1b1b",
+            "secondary-fixed": "#fedeb2",
+            "background": "#fbf9f5",
+            "error": "#ba1a1a",
+            "tertiary": "#000000",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface-tint": "#5f5e5e",
+            "on-surface": "#1b1c1a",
+            "on-primary-fixed-variant": "#474646",
+            "outline": "#747878",
+            "surface-bright": "#fbf9f5",
+            "tertiary-fixed-dim": "#cbc5c1",
+            "primary": "#000000",
+            "on-secondary": "#ffffff",
+            "secondary": "#725b38",
+            "surface-container-low": "#f5f3ef",
+            "surface-container": "#efeeea",
+            "secondary-fixed-dim": "#e0c298",
+            "on-secondary-fixed": "#281800",
+            "on-tertiary": "#ffffff",
+            "surface-container-highest": "#e4e2de",
+            "tertiary-fixed": "#e7e1dc",
+            "error-container": "#ffdad6",
+            "surface": "#fbf9f5",
+            "on-primary-container": "#858383",
+            "on-secondary-fixed-variant": "#584323",
+            "inverse-primary": "#c9c6c5",
+            "on-secondary-container": "#78603e",
+            "secondary-container": "#fedeb2",
+            "on-tertiary-container": "#87837f",
+            "on-primary-fixed": "#1c1b1b",
+            "on-surface-variant": "#444748"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-lg": "2rem",
+            "gutter": "1.5rem",
+            "space-2xl": "6rem",
+            "gutter-desktop": "2.5rem",
+            "space-md": "1rem",
+            "margin-desktop": "5rem",
+            "space-xs": "0.25rem",
+            "margin-tablet": "3rem",
+            "margin": "1.5rem",
+            "space-xl": "4rem"
+          },
+          "fontFamily": {
+            "display-hero-mobile": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"],
+            "label-caps-md": ["Hanken Grotesk"],
+            "label-caps-sm": ["Hanken Grotesk"],
+            "label-caps-lg": ["Hanken Grotesk"],
+            "title-editorial": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-md": ["Hanken Grotesk"],
+            "display-hero": ["Playfair Display"],
+            "body-lg": ["Hanken Grotesk"],
+            "headline-lg": ["Playfair Display"],
+            "body-sm": ["Hanken Grotesk"]
+          },
+          "fontSize": {
+            "display-hero-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-caps-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.22em", "fontWeight": "500" }],
+            "label-caps-sm": ["9px", { "lineHeight": "12px", "letterSpacing": "0.26em", "fontWeight": "600" }],
+            "label-caps-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.18em", "fontWeight": "500" }],
+            "title-editorial": ["20px", { "lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "display-hero": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-lg": ["17px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300" }],
+            "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* Bespoke Plaque Detail */
+    .monogram-border {
+      box-shadow: inset 0 0 0 1px #c4c7c7, inset 0 0 0 3px #fbf9f5, inset 0 0 0 4px #725b38;
+    }
+  </style>
+  <!-- Local Luxury Design System & Offline Resilience -->
+  <link rel="stylesheet" href="assets/css/luxury-atelier.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <script src="assets/js/icons.js" defer></script>
+  <script src="assets/js/lucide.min.js" defer></script>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen flex flex-col justify-between">
+<!-- TOP APP BAR / SHARED COMPONENT -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-sm border-b border-outline-variant/30 dark:border-outline/20">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
+<!-- Brand Logo / Wordmark -->
+<a class="flex items-center space-x-3 group" href="index.html">
+<img alt="BINASH IMPEX" class="h-6 md:h-8 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80" src="assets/images/logo.png"/>
+</a>
+<!-- Navigation Links (Centered) -->
+<nav class="hidden xl:flex items-center space-x-8">
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="collections.html">Collections</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="collections.html">Men</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="collections.html">Women</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="about.html">About Us</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="atelier.html">Our Craft</a>
+<a class="text-on-surface-variant dark:text-surface-dim hover:text-primary dark:hover:text-inverse-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="contact.html">Contact</a>
+</nav>
+<!-- Trailing Primary Action & Icons -->
+<div class="flex items-center space-x-6">
+<!-- Private Client Active Indicator / Pill -->
+<span class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container border border-primary text-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Private Client
+        </span>
+<!-- Trailing Icon Actions -->
+<div class="flex items-center space-x-4 text-on-surface-variant">
+<button aria-label="Payments" class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</button>
+<button aria-label="Search" class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button aria-label="Client Portal" class="hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</button>
+<button aria-label="Salon Bag" class="hover:text-primary transition-colors relative">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1.5 w-3.5 h-3.5 bg-primary text-on-primary text-[8px] flex items-center justify-center font-bold">1</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN CANVAS -->
+<main class="w-full mx-auto max-w-[1920px] px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl flex-1">
+<!-- 1. HERO INTRO / EDITORIAL HEADER -->
+<section class="max-w-4xl mx-auto text-center mb-space-2xl">
+<!-- Monogram Plaque -->
+<div class="inline-flex items-center gap-3 px-4 py-1.5 border border-outline-variant/50 bg-surface-container-low mb-space-md">
+<span class="material-symbols-outlined text-secondary text-[16px]">stars</span>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.26em] uppercase">Maison BINASH IMPEX • Private Salons &amp; Travelling Tailor</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-tight mb-space-md">
+        Commission Your Legacy: Private Sartorial Appointment
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-light max-w-2xl mx-auto leading-relaxed mb-space-lg">
+        Reserve an exclusive consultation at one of our global flagship salons or arrange for our Master Cutter and archival fabric trunks to attend your private residence, diplomatic suite, or yacht worldwide.
+      </p>
+<!-- Key Guarantees Broadsheet Ribbon -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter border-y border-outline-variant/40 py-4 text-left">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">verified_user</span>
+<div>
+<p class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-on-surface">By Appointment Exclusively</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">One patron per private salon</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">content_cut</span>
+<div>
+<p class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-on-surface">Master Cutter Consultation</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Biella &amp; Savile Row trained</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">inventory_2</span>
+<div>
+<p class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-on-surface">Archival Cloth Access</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Loro Piana &amp; Dormeuil vaults</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">concierge</span>
+<div>
+<p class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-on-surface">White-Glove Service</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Global courier &amp; hand delivery</p>
+</div>
+</div>
+</div>
+</section>
+<!-- STEP PROCESS INDICATOR -->
+<div class="max-w-6xl mx-auto mb-space-xl">
+<div class="grid grid-cols-4 border-b border-outline-variant/40 pb-4 text-left">
+<div class="border-b-2 border-primary pb-3 -mb-[18px]">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary block mb-1">01 / DISCIPLINE</span>
+<span class="font-label-caps-md text-label-caps-md text-primary uppercase font-semibold">Salon &amp; Venue</span>
+</div>
+<div class="border-b-2 border-outline-variant/40 pb-3 -mb-[18px] opacity-60">
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant block mb-1">02 / SARTORIAL</span>
+<span class="font-label-caps-md text-label-caps-md text-on-surface uppercase">Commission Cloth</span>
+</div>
+<div class="border-b-2 border-outline-variant/40 pb-3 -mb-[18px] opacity-60">
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant block mb-1">03 / SCHEDULE</span>
+<span class="font-label-caps-md text-label-caps-md text-on-surface uppercase">Date &amp; Cutter</span>
+</div>
+<div class="border-b-2 border-outline-variant/40 pb-3 -mb-[18px] opacity-60">
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant block mb-1">04 / DISCRETION</span>
+<span class="font-label-caps-md text-label-caps-md text-on-surface uppercase">Patron Dossier</span>
+</div>
+</div>
+</div>
+<!-- MAIN TWO-COLUMN BOOKING ENGINE -->
+<div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop">
+<!-- LEFT 8-COLUMN BOOKING CONFIGURATOR -->
+<div class="lg:col-span-8 space-y-space-xl">
+<!-- SECTION A: EXPERIENCE TYPE SELECTION -->
+<div class="border border-outline-variant/40 bg-surface p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase">Step 01 • Consultation Modality</span>
+<h2 class="font-title-editorial text-title-editorial text-primary">Select Appointment Sanctuary</h2>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase">3 Options</span>
+</div>
+<!-- Cards Grid -->
+<div class="grid grid-cols-1 gap-space-md mb-space-md">
+<!-- Option 1: Global Flagship Salon (Selected) -->
+<label class="relative block border-2 border-primary bg-surface-container-low p-space-md cursor-pointer transition-all">
+<input checked="" class="sr-only" name="experience_type" type="radio" value="flagship"/>
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-primary"></span>
+<h3 class="font-title-editorial text-title-editorial text-primary">Global Flagship Private Salon</h3>
+<span class="font-label-caps-sm text-label-caps-sm px-2 py-0.5 bg-primary text-on-primary uppercase">Recommended</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">
+                    Exclusive residency in our sound-dampened bespoke salons. Complete bolt library, broadcloth draping, calibrated natural light chambers, and Dom Pérignon vintage reception.
+                  </p>
+</div>
+<span class="material-symbols-outlined text-primary text-xl">apartment</span>
+</div>
+<!-- Flagship City Selector Pills -->
+<div class="mt-space-md pt-space-md border-t border-outline-variant/30">
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface uppercase mb-space-sm">Select Global Flagship:</p>
+<div class="flex flex-wrap gap-2">
+<button class="px-3 py-1.5 border border-primary bg-primary text-on-primary font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em]" type="button">
+                    Mayfair • London (42 Savile Row)
+                  </button>
+<button class="px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] transition-colors" type="button">
+                    Via Montenapoleone • Milan
+                  </button>
+<button class="px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] transition-colors" type="button">
+                    Rue du Rhône • Geneva
+                  </button>
+<button class="px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] transition-colors" type="button">
+                    Madison Avenue • New York
+                  </button>
+<button class="px-3 py-1.5 border border-outline-variant bg-surface hover:border-primary text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] transition-colors" type="button">
+                    Ginza Atelier • Tokyo
+                  </button>
+</div>
+</div>
+</label>
+<!-- Option 2: Travelling Tailor Service -->
+<label class="relative block border border-outline-variant/60 bg-surface p-space-md hover:border-primary cursor-pointer transition-all">
+<input class="sr-only" name="experience_type" type="radio" value="travelling"/>
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 border border-outline"></span>
+<h3 class="font-title-editorial text-title-editorial text-primary">Private Travelling Atelier</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">
+                    Our Senior Master Cutter travels directly to your private estate, luxury hotel suite, yacht, or diplomatic chancellery with sample garments and raw cloth folios.
+                  </p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-xl">flight_takeoff</span>
+</div>
+</label>
+<!-- Option 3: Virtual Archival Session -->
+<label class="relative block border border-outline-variant/60 bg-surface p-space-md hover:border-primary cursor-pointer transition-all">
+<input class="sr-only" name="experience_type" type="radio" value="virtual"/>
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 border border-outline"></span>
+<h3 class="font-title-editorial text-title-editorial text-primary">Virtual Archival Master Consultation</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">
+                    High-definition video consultation with our Master of Savoir-Faire. A presentation trunk with 18 custom-selected luxury wool and vicuña swatches is couriered in advance.
+                  </p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-xl">video_camera_front</span>
+</div>
+</label>
+</div>
+</div>
+<!-- SECTION B: SARTORIAL DISCIPLINE & FABRIC FOCUS -->
+<div class="border border-outline-variant/40 bg-surface p-space-lg">
+<div class="mb-space-md">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase">Step 02 • Sartorial Scope</span>
+<h2 class="font-title-editorial text-title-editorial text-primary">Intended Garments &amp; Rare Mill Fabrics</h2>
+</div>
+<!-- Garment Selection Checkboxes -->
+<div class="space-y-space-md mb-space-lg">
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface uppercase">Commission Desired (Select All Applicable):</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<label class="flex items-center space-x-3 p-3 border border-primary bg-surface-container-low cursor-pointer">
+<input checked="" class="w-4 h-4 border border-primary text-primary focus:ring-0 rounded-none" type="checkbox"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase">Bespoke Overcoat &amp; Greatcoat</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">480gsm Double-faced Cashmere</p>
+</div>
+</label>
+<label class="flex items-center space-x-3 p-3 border border-primary bg-surface-container-low cursor-pointer">
+<input checked="" class="w-4 h-4 border border-primary text-primary focus:ring-0 rounded-none" type="checkbox"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase">Bespoke Two-Piece / Three-Piece Suit</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Full floating canvas, hand-padded lapel</p>
+</div>
+</label>
+<label class="flex items-center space-x-3 p-3 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<input class="w-4 h-4 border border-outline text-primary focus:ring-0 rounded-none" type="checkbox"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase">Black Tie Ceremonial &amp; Tuxedo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pure silk faille facing, barathea weave</p>
+</div>
+</label>
+<label class="flex items-center space-x-3 p-3 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<input class="w-4 h-4 border border-outline text-primary focus:ring-0 rounded-none" type="checkbox"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase">Handmade Silk Evening Cape &amp; Trench</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Archival gabardine &amp; Mulberry silk lining</p>
+</div>
+</label>
+<label class="flex items-center space-x-3 p-3 border border-outline-variant hover:border-primary cursor-pointer transition-colors md:col-span-2">
+<input class="w-4 h-4 border border-outline text-primary focus:ring-0 rounded-none" type="checkbox"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase">Bespoke Cashmere Wardrobe &amp; Separates</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hand-spun Scottish cashmere knits and vicuña trouser pairings</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Mill Selection -->
+<div>
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface uppercase mb-space-sm">Archival Mill Vault Selection:</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<button class="border border-primary bg-primary text-on-primary py-2 px-3 text-center" type="button">
+<p class="font-label-caps-sm text-label-caps-sm uppercase">Biella 180s Wool</p>
+<span class="font-body-sm text-body-sm opacity-80">Superfine Worsted</span>
+</button>
+<button class="border border-outline-variant hover:border-primary py-2 px-3 text-center transition-colors" type="button">
+<p class="font-label-caps-sm text-label-caps-sm uppercase text-primary">Mongolian Cashmere</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Combed Grade 1</span>
+</button>
+<button class="border border-outline-variant hover:border-primary py-2 px-3 text-center transition-colors" type="button">
+<p class="font-label-caps-sm text-label-caps-sm uppercase text-primary">Mulberry Silk</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Como Loom Jacquard</span>
+</button>
+<button class="border border-outline-variant hover:border-primary py-2 px-3 text-center transition-colors" type="button">
+<p class="font-label-caps-sm text-label-caps-sm uppercase text-primary">Vicuña &amp; Guanaco</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Peruvian Archival</span>
+</button>
+</div>
+</div>
+</div>
+<!-- SECTION C: CALENDAR & TIME HORIZON -->
+<div class="border border-outline-variant/40 bg-surface p-space-lg">
+<div class="mb-space-md">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase">Step 03 • Calendar &amp; Master Sartor</span>
+<h2 class="font-title-editorial text-title-editorial text-primary">Date, Horizon &amp; Cutter Assignment</h2>
+</div>
+<!-- Editorial Month Picker Header -->
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-3 mb-space-md">
+<span class="font-headline-sm text-headline-sm text-primary">November 2025</span>
+<div class="flex items-center space-x-2">
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center border border-outline-variant hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- 7-Day Stripped Calendar Selector -->
+<div class="grid grid-cols-7 gap-2 text-center mb-space-lg">
+<div class="p-2 border border-outline-variant/30 opacity-40">
+<span class="font-label-caps-sm text-label-caps-sm block text-on-surface-variant">MON</span>
+<span class="font-title-editorial text-title-editorial text-on-surface-variant">10</span>
+<span class="font-label-caps-sm text-[8px] text-error block mt-1 uppercase">Full</span>
+</div>
+<div class="p-2 border border-outline-variant/30 opacity-40">
+<span class="font-label-caps-sm text-label-caps-sm block text-on-surface-variant">TUE</span>
+<span class="font-title-editorial text-title-editorial text-on-surface-variant">11</span>
+<span class="font-label-caps-sm text-[8px] text-error block mt-1 uppercase">Full</span>
+</div>
+<div class="p-2 border border-primary bg-primary text-on-primary cursor-pointer">
+<span class="font-label-caps-sm text-label-caps-sm block opacity-70">WED</span>
+<span class="font-title-editorial text-title-editorial">12</span>
+<span class="font-label-caps-sm text-[8px] text-secondary-fixed block mt-1 uppercase">Active</span>
+</div>
+<div class="p-2 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<span class="font-label-caps-sm text-label-caps-sm block text-on-surface-variant">THU</span>
+<span class="font-title-editorial text-title-editorial text-primary">13</span>
+<span class="font-label-caps-sm text-[8px] text-secondary block mt-1 uppercase">2 Slots</span>
+</div>
+<div class="p-2 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<span class="font-label-caps-sm text-label-caps-sm block text-on-surface-variant">FRI</span>
+<span class="font-title-editorial text-title-editorial text-primary">14</span>
+<span class="font-label-caps-sm text-[8px] text-secondary block mt-1 uppercase">1 Slot</span>
+</div>
+<div class="p-2 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<span class="font-label-caps-sm text-label-caps-sm block text-on-surface-variant">SAT</span>
+<span class="font-title-editorial text-title-editorial text-primary">15</span>
+<span class="font-label-caps-sm text-[8px] text-secondary block mt-1 uppercase">3 Slots</span>
+</div>
+<div class="p-2 border border-outline-variant/30 opacity-40">
+<span class="font-label-caps-sm text-label-caps-sm block text-on-surface-variant">SUN</span>
+<span class="font-title-editorial text-title-editorial text-on-surface-variant">16</span>
+<span class="font-label-caps-sm text-[8px] text-on-surface-variant block mt-1 uppercase">Closed</span>
+</div>
+</div>
+<!-- Time Slots -->
+<div class="mb-space-lg">
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface uppercase mb-space-sm">Available Salon Sessions (Wednesday, Nov 12):</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<button class="border border-outline-variant hover:border-primary p-3 text-left transition-colors">
+<span class="font-label-caps-md text-label-caps-md block text-primary uppercase">10:30 AM</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Morning Digestif &amp; Cutting</span>
+</button>
+<button class="border-2 border-primary bg-surface-container-low p-3 text-left">
+<span class="font-label-caps-md text-label-caps-md block text-primary uppercase font-bold">02:30 PM</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Afternoon Private Salon</span>
+</button>
+<button class="border border-outline-variant hover:border-primary p-3 text-left transition-colors">
+<span class="font-label-caps-md text-label-caps-md block text-primary uppercase">05:00 PM</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Evening Digestif &amp; Drape</span>
+</button>
+</div>
+</div>
+<!-- Master Sartor Preference -->
+<div>
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface uppercase mb-space-sm">Dedicated Sartor Request:</p>
+<div class="space-y-2">
+<label class="flex items-center justify-between p-3 border border-primary bg-surface-container-low cursor-pointer">
+<div class="flex items-center space-x-3">
+<input checked="" class="text-primary focus:ring-0" name="tailor_pref" type="radio"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md uppercase text-primary font-semibold">Maestro Aurelio Vanezi</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chief Cutter • 38 Years Savile Row &amp; Biella Heritage</p>
+</div>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase">Confirmed Present</span>
+</label>
+<label class="flex items-center justify-between p-3 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<div class="flex items-center space-x-3">
+<input class="text-primary focus:ring-0" name="tailor_pref" type="radio"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md uppercase text-primary">Signora Valeria Rossi</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hand-Finishing &amp; Monogramming Director</p>
+</div>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase">Available</span>
+</label>
+<label class="flex items-center justify-between p-3 border border-outline-variant hover:border-primary cursor-pointer transition-colors">
+<div class="flex items-center space-x-3">
+<input class="text-primary focus:ring-0" name="tailor_pref" type="radio"/>
+<div>
+<p class="font-label-caps-md text-label-caps-md uppercase text-primary">First Available Master Sartor</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Allocated based on specific commission discipline</p>
+</div>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase">Optimal</span>
+</label>
+</div>
+</div>
+</div>
+<!-- SECTION D: DISCREET PATRON PARTICULARS FORM -->
+<div class="border border-outline-variant/40 bg-surface p-space-lg">
+<div class="mb-space-md">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase">Step 04 • Archival Ledger</span>
+<h2 class="font-title-editorial text-title-editorial text-primary">Discreet Patron Particulars</h2>
+</div>
+<form class="space-y-space-md" onsubmit="event.preventDefault();">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<div class="md:col-span-3">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Title / Honorific</label>
+<select class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none">
+<option>Mr.</option>
+<option>Madame</option>
+<option>Lord</option>
+<option>Ambassador</option>
+<option>Dr.</option>
+<option>Sir</option>
+</select>
+</div>
+<div class="md:col-span-9">
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Full Legal Name</label>
+<input class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none" type="text" value="Alexander Vance Montclair"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Confidential Email Address</label>
+<input class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none" type="email" value="a.montclair@montclair-holdings.co.uk"/>
+</div>
+<div>
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Private Telephone / Signal</label>
+<input class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none" type="tel" value="+44 20 7946 0912"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Preferred Atelier Language</label>
+<select class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none">
+<option>English (UK / US)</option>
+<option>Italiano</option>
+<option>Français</option>
+<option>Japanese (日本語)</option>
+<option>العربية (Arabic)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Fitting Location (If Travelling Tailor)</label>
+<input class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none" placeholder="e.g. Connaught Hotel Suite, London W1" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase mb-1">Archival Commission Notes &amp; Specific Garment Desires</label>
+<textarea class="w-full bg-surface border border-outline-variant text-on-surface p-2.5 font-body-sm text-body-sm focus:border-primary focus:ring-0 rounded-none" placeholder="Detail any specific event horizons, silhouette preferences, vintage inspirations, or anatomical considerations..." rows="3"></textarea>
+</div>
+<!-- Privacy Guarantee Badge -->
+<div class="p-3 border border-outline-variant/50 bg-surface-container-low flex items-start space-x-3">
+<span class="material-symbols-outlined text-secondary text-lg mt-0.5">lock</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="font-medium text-on-surface">Diplomatic Non-Disclosure Protocol:</strong> Patron measurements, private addresses, and fabric archives are retained under offline, encrypted cold-vault security. No patron records are ever disclosed or shared.
+              </p>
+</div>
+</form>
+</div>
+</div>
+<!-- RIGHT 4-COLUMN COMMISSION LEDGER (STICKY ARCHIVAL FOLIO) -->
+<div class="lg:col-span-4">
+<div class="sticky top-28 space-y-space-lg">
+<div class="border-2 border-primary bg-surface p-space-lg shadow-sm">
+<div class="border-b border-outline-variant/50 pb-space-sm mb-space-md flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">Commission Folio</span>
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant">Ref: BP-8842</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-md">Appointment Summary</h3>
+<div class="space-y-space-md mb-space-lg font-body-sm text-body-sm">
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Sanctuary:</span>
+<span class="text-on-surface font-medium text-right">Mayfair Flagship Salon<br/><span class="text-[11px] text-secondary">Savile Row, London</span></span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Date &amp; Time:</span>
+<span class="text-on-surface font-medium text-right">Wednesday, Nov 12, 2025<br/><span class="text-[11px] text-secondary">02:30 PM (90 Min)</span></span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Master Cutter:</span>
+<span class="text-on-surface font-medium text-right">Maestro Aurelio Vanezi</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Commissions:</span>
+<span class="text-on-surface font-medium text-right">Bespoke Greatcoat<br/>Bespoke Suiting</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Cloth Selection:</span>
+<span class="text-on-surface font-medium text-right">Biella 180s &amp; Cashmere</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Archival Folio:</span>
+<span class="text-on-surface font-medium text-secondary">Complimentary Prepared</span>
+</div>
+</div>
+<!-- Total / Retainer Notice -->
+<div class="p-3 bg-surface-container-low border border-outline-variant/40 mb-space-md">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-caps-sm text-label-caps-sm uppercase text-on-surface-variant">Consultation Fee</span>
+<span class="font-label-caps-md text-label-caps-md uppercase text-primary font-bold">Complimentary</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant leading-tight">
+                Fitting salon, bespoke refreshments, and swatch trunk preparation are extended courtesy of Maison BINASH IMPEX. Commission deposits apply upon cloth cutting.
+              </p>
+</div>
+<!-- Action Buttons -->
+<button class="w-full py-4 bg-primary text-on-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase hover:bg-neutral-800 transition-colors duration-200 mb-3 flex items-center justify-center space-x-2">
+<span>Confirm Bespoke Reservation</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="w-full py-3 bg-transparent border border-primary text-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase hover:bg-primary hover:text-on-primary transition-all duration-200 flex items-center justify-center space-x-2">
+<span class="material-symbols-outlined text-sm">phone_in_talk</span>
+<span>Contact Direct Concierge</span>
+</button>
+<!-- Direct Concierge Note -->
+<div class="mt-4 pt-3 text-center border-t border-outline-variant/30">
+<p class="font-body-sm text-[12px] text-on-surface-variant">
+                Urgent requests? Speak directly with Chief Private Client Concierge on <a class="underline text-primary" href="tel:+442079460999">+44 20 7946 0999</a>
+</p>
+</div>
+</div>
+<!-- Archival Authenticity Card -->
+<div class="border border-outline-variant/40 bg-surface-container-low p-space-md">
+<div class="flex items-center space-x-3 mb-2">
+<span class="material-symbols-outlined text-secondary">verified</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase text-on-surface">Numbered Pattern Ledger</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Every patron is drafted an individual, hand-sheared paper pattern preserved in our Biella archives for lifetime reorders and alterations.
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. PROVENANCE & SALON ATMOSPHERE SHOWCASE -->
+<section class="max-w-6xl mx-auto my-space-2xl pt-space-xl border-t border-outline-variant/40">
+<div class="mb-space-lg text-center">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">Savoir-Faire &amp; Architectural Presence</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-1">The Sartorial Atmosphere</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-desktop items-stretch">
+<!-- Panel 1: Master Tailor in Atelier -->
+<div class="border border-outline-variant/40 bg-surface flex flex-col justify-between overflow-hidden">
+<div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+<img alt="Master Tailor in Sartorial Atelier" class="w-full h-full object-cover grayscale contrast-125 hover:scale-105 transition-transform duration-700" src="assets/images/tailor-craft.png"/>
+<div class="absolute bottom-3 left-3 bg-surface/90 px-3 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-wider text-primary">
+              Savile Row &amp; Biella Atelier
+            </div>
+</div>
+<div class="p-space-lg">
+<span class="material-symbols-outlined text-secondary text-2xl mb-2">format_quote</span>
+<p class="font-headline-sm text-[20px] text-primary italic leading-relaxed mb-4">
+              "A bespoke commission is an intimate dialogue between your anatomy, our unhurried hands, and the world's most noble natural fibers."
+            </p>
+<div class="flex items-center justify-between border-t border-outline-variant/30 pt-3">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-on-surface">Maestro Aurelio Vanezi</span>
+<span class="font-body-sm text-body-sm text-secondary">Chief Cutter, Maison BINASH IMPEX</span>
+</div>
+</div>
+</div>
+<!-- Panel 2: Model in Outerwear / Finished Silhouette -->
+<div class="border border-outline-variant/40 bg-surface flex flex-col justify-between overflow-hidden">
+<div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+<img alt="Patron in Finished Bespoke Silhouette" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" src="assets/images/men-editorial.png"/>
+<div class="absolute bottom-3 left-3 bg-surface/90 px-3 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-wider text-primary">
+              The Evening Silhouette
+            </div>
+</div>
+<div class="p-space-lg">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-secondary block mb-1">Archival Execution</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-2">Unstructured Lightness &amp; Anatomical Drape</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+              Each garment undergoes three intermediate basted fittings. Over seventy hours of meticulous hand-stitching yields an outerwear silhouette that commands silent authority.
+            </p>
+<div class="flex items-center space-x-6 border-t border-outline-variant/30 pt-3 font-label-caps-sm text-label-caps-sm uppercase text-on-surface-variant">
+<span>72 Hand-Stitched Hours</span>
+<span>•</span>
+<span>Pure Horsehair Canvas</span>
+<span>•</span>
+<span>Horn Button Finishes</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. WORLDWIDE ATELIER DIRECTORY & CLIENT CONCIERGE -->
+<section class="max-w-6xl mx-auto mb-space-2xl border border-outline-variant/40 bg-surface-container-low p-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em]">Global Sanctuaries</span>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-1">Direct Private Client Concierges</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+          Direct lines to our private salon managing directors for bespoke appointments, travelling tailor dispatch, and archival fabric vault viewings.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-gutter border-t border-outline-variant/40 pt-space-md">
+<!-- London -->
+<div class="space-y-1">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold">London Mayfair</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">42 Savile Row / Old Bond</p>
+<p class="font-body-sm text-[12px] text-primary"><a class="hover:underline" href="tel:+442079460911">+44 20 7946 0911</a></p>
+<span class="inline-block mt-2 font-label-caps-sm text-[9px] uppercase px-1.5 py-0.5 bg-surface text-secondary border border-outline-variant/50">Private Salon Open</span>
+</div>
+<!-- Milan -->
+<div class="space-y-1">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold">Milano Quadrilatero</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Via Montenapoleone 18</p>
+<p class="font-body-sm text-[12px] text-primary"><a class="hover:underline" href="tel:+39028946012">+39 02 8946 012</a></p>
+<span class="inline-block mt-2 font-label-caps-sm text-[9px] uppercase px-1.5 py-0.5 bg-surface text-secondary border border-outline-variant/50">Weaving Vault</span>
+</div>
+<!-- Geneva -->
+<div class="space-y-1">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold">Genève Bel-Air</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Rue du Rhône 48</p>
+<p class="font-body-sm text-[12px] text-primary"><a class="hover:underline" href="tel:+4122718900">+41 22 718 900</a></p>
+<span class="inline-block mt-2 font-label-caps-sm text-[9px] uppercase px-1.5 py-0.5 bg-surface text-secondary border border-outline-variant/50">By Appointment</span>
+</div>
+<!-- New York -->
+<div class="space-y-1">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold">New York Penthouse</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">740 Madison Avenue</p>
+<p class="font-body-sm text-[12px] text-primary"><a class="hover:underline" href="tel:+12125550198">+1 212 555 0198</a></p>
+<span class="inline-block mt-2 font-label-caps-sm text-[9px] uppercase px-1.5 py-0.5 bg-surface text-secondary border border-outline-variant/50">Private Penthouse</span>
+</div>
+<!-- Tokyo -->
+<div class="space-y-1">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold">Tokyo Ginza</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Ginza 6-Chome, Chuo-ku</p>
+<p class="font-body-sm text-[12px] text-primary"><a class="hover:underline" href="tel:+81355550144">+81 3 5555 0144</a></p>
+<span class="inline-block mt-2 font-label-caps-sm text-[9px] uppercase px-1.5 py-0.5 bg-surface text-secondary border border-outline-variant/50">Private Suite</span>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER / SHARED COMPONENT -->
+<footer class="w-full bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant/40 dark:border-outline/30">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
+<!-- Brand & Archival Statement -->
+<div class="md:col-span-4 space-y-space-sm">
+<a class="inline-block" href="#">
+<img alt="BINASH IMPEX" class="h-7 w-auto object-contain" src="assets/images/logo.png"/>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mt-space-sm">
+          Archival haute couture, bespoke tailoring, and rare woolens crafted in limited quantities for private international clientele.
+        </p>
+<div class="pt-space-sm flex items-center space-x-3 text-secondary">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase">Private Salon Directory</span>
+<span class="text-xs">•</span>
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase">Biella Archives</span>
+</div>
+</div>
+<!-- Links Column 1: Client Relations -->
+<div class="md:col-span-3 space-y-space-sm">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold tracking-[0.22em]">Client Services</p>
+<ul class="space-y-2">
+<li><a class="text-primary dark:text-inverse-primary font-medium underline underline-offset-8 font-body-sm text-body-sm" href="#">Private Concierge</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Bespoke Appointments</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Care &amp; Provenance</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Global Flagships</a></li>
+</ul>
+</div>
+<!-- Links Column 2: Maison Heritage -->
+<div class="md:col-span-3 space-y-space-sm">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold tracking-[0.22em]">Maison Heritage</p>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Sartorial Atelier</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Maison Heritage</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Privacy &amp; Disclosures</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 font-body-sm text-body-sm" href="#">Legal Terms</a></li>
+</ul>
+</div>
+<!-- Links Column 3: Archival Dispatch -->
+<div class="md:col-span-2 space-y-space-sm">
+<p class="font-label-caps-md text-label-caps-md text-primary uppercase font-bold tracking-[0.22em]">Direct Ledger</p>
+<p class="font-body-sm text-[12px] text-on-surface-variant leading-relaxed">
+          Sign up to receive confidential notice of new bolt arrivals and seasonal travelling tailor horizons.
+        </p>
+<div class="flex border-b border-primary pt-1">
+<input class="w-full bg-transparent border-0 text-primary text-xs p-1 focus:ring-0 placeholder:text-on-surface-variant/60" placeholder="Patron email" type="email"/>
+<button class="text-primary hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Copyright Sub-bar -->
+<div class="col-span-1 md:col-span-12 pt-space-lg border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between text-on-surface-variant">
+<p class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em]">
+          © 2025 BINASH IMPEX HAUTE COUTURE. ALL RIGHTS RESERVED. ARCHIVAL PRESERVATION APPLIED.
+        </p>
+<div class="flex items-center space-x-6 mt-4 md:mt-0 font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em]">
+<span>Security Protocol L-4</span>
+<span>•</span>
+<span>London</span>
+<span>•</span>
+<span>Milano</span>
+<span>•</span>
+<span>Genève</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

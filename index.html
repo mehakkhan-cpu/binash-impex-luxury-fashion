@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BINASH IMPEX — Haute Couture &amp; Ready-to-Wear</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="assets/js/tailwind.min.js"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#584323",
+            "primary": "#000000",
+            "outline": "#747878",
+            "surface-container-high": "#eae8e4",
+            "on-surface-variant": "#444748",
+            "error-container": "#ffdad6",
+            "surface-container-highest": "#e4e2de",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#494643",
+            "inverse-on-surface": "#f2f0ed",
+            "outline-variant": "#c4c7c7",
+            "surface-tint": "#5f5e5e",
+            "primary-fixed-dim": "#c9c6c5",
+            "primary-fixed": "#e5e2e1",
+            "on-error": "#ffffff",
+            "secondary-fixed": "#fedeb2",
+            "on-primary-fixed": "#1c1b1b",
+            "inverse-primary": "#c9c6c5",
+            "on-background": "#1b1c1a",
+            "surface-container": "#efeeea",
+            "on-secondary": "#ffffff",
+            "on-surface": "#1b1c1a",
+            "surface-container-low": "#f5f3ef",
+            "tertiary-container": "#1d1b18",
+            "secondary-container": "#fedeb2",
+            "primary-container": "#1c1b1b",
+            "on-tertiary-container": "#87837f",
+            "tertiary-fixed": "#e7e1dc",
+            "secondary-fixed-dim": "#e0c298",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "on-primary-container": "#858383",
+            "surface-variant": "#e4e2de",
+            "on-error-container": "#93000a",
+            "background": "#fbf9f5",
+            "tertiary-fixed-dim": "#cbc5c1",
+            "surface-dim": "#dbdad6",
+            "on-primary-fixed-variant": "#474646",
+            "on-tertiary-fixed": "#1d1b18",
+            "on-secondary-fixed": "#281800",
+            "surface": "#fbf9f5",
+            "surface-bright": "#fbf9f5",
+            "inverse-surface": "#30312e",
+            "tertiary": "#000000",
+            "on-secondary-container": "#78603e",
+            "secondary": "#725b38"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-2xl": "6rem",
+            "space-sm": "0.5rem",
+            "gutter-desktop": "2.5rem",
+            "space-xl": "4rem",
+            "margin-tablet": "3rem",
+            "space-md": "1rem",
+            "margin-desktop": "5rem",
+            "space-lg": "2rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Hanken Grotesk"],
+            "label-caps-md": ["Hanken Grotesk"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Hanken Grotesk"],
+            "display-hero": ["Playfair Display"],
+            "display-hero-mobile": ["Playfair Display"],
+            "label-caps-lg": ["Hanken Grotesk"],
+            "headline-sm": ["Playfair Display"],
+            "label-caps-sm": ["Hanken Grotesk"],
+            "body-md": ["Hanken Grotesk"],
+            "headline-lg": ["Playfair Display"],
+            "title-editorial": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-sm": ["13px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+            "label-caps-md": ["11px", {"lineHeight": "14px", "letterSpacing": "0.22em", "fontWeight": "500"}],
+            "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "500"}],
+            "headline-lg-mobile": ["34px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+            "body-lg": ["17px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300"}],
+            "display-hero": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+            "display-hero-mobile": ["44px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+            "label-caps-lg": ["13px", {"lineHeight": "16px", "letterSpacing": "0.18em", "fontWeight": "500"}],
+            "headline-sm": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500"}],
+            "label-caps-sm": ["9px", {"lineHeight": "12px", "letterSpacing": "0.26em", "fontWeight": "600"}],
+            "body-md": ["15px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+            "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.015em", "fontWeight": "400"}],
+            "title-editorial": ["20px", {"lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+    .material-symbols-fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+    /* Luxury Architectural Drawer Transitions */
+    #cart-drawer {
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #cart-backdrop {
+      transition: opacity 0.4s ease;
+    }
+    #quickview-modal {
+      transition: opacity 0.35s ease, visibility 0.35s;
+    }
+  </style>
+  <!-- Local Luxury Design System & Offline Resilience -->
+  <link rel="stylesheet" href="assets/css/luxury-atelier.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <script src="assets/js/icons.js" defer></script>
+  <script src="assets/js/lucide.min.js" defer></script>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen flex flex-col">
+<!-- TOP LUXURY UTILITY TICKER -->
+<div class="w-full bg-primary text-on-primary py-1.5 px-4 text-center border-b border-primary-container">
+<div class="max-w-[1920px] mx-auto flex items-center justify-between font-label-caps-sm text-label-caps-sm tracking-[0.26em] uppercase">
+<span class="hidden md:inline text-primary-fixed-dim">Maison Fondée 2025</span>
+<span class="mx-auto md:mx-0">Complimentary White-Glove Courier Across Pakistan &amp; Select Global Destinations</span>
+<span class="hidden md:inline text-primary-fixed-dim">Bespoke Salons Open</span>
+</div>
+</div>
+<!-- NAVIGATION BAR (Shared Component Anchor) -->
+<header class="bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-sm docked full-width top-0 sticky z-50 border-b border-outline-variant/30 transition-all duration-300">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
+<!-- Brand Logo / Wordmark -->
+<div class="flex items-center gap-space-lg">
+<a class="block hover:opacity-90 transition-opacity" href="index.html">
+<img alt="BINASH IMPEX HAUTE COUTURE &amp; READY-TO-WEAR" class="h-8 md:h-10 w-auto object-contain" src="assets/images/logo.png"/>
+</a>
+</div>
+<!-- Main Navigation Links (Strict 4 Pages with Active State) -->
+<nav class="hidden lg:flex items-center space-x-8 xl:space-x-12">
+<a class="text-primary border-b border-primary pb-1 tracking-[0.22em] uppercase font-label-caps-md text-label-caps-md" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="collections.html">Collections</a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="about.html">About Us</a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="contact.html">Contact Us</a>
+</nav>
+<!-- Trailing Actions & Icons -->
+<div class="flex items-center space-x-5 md:space-x-7">
+<!-- Currency Indicator -->
+<div class="flex items-center border border-outline-variant/60 px-2.5 py-1 text-on-surface font-label-caps-sm text-label-caps-sm tracking-[0.2em]">
+<span>PKR (₨)</span>
+</div>
+<!-- Search Action -->
+<button aria-label="Search Collection" class="text-on-surface hover:text-secondary transition-colors duration-200 flex items-center" type="button">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<!-- Wishlist with Badge (2) -->
+<button aria-label="Wishlist" class="relative text-on-surface hover:text-secondary transition-colors duration-200 flex items-center" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span class="absolute -top-1.5 -right-2 bg-primary text-on-primary font-label-caps-sm text-[8px] h-3.5 w-3.5 flex items-center justify-center rounded-none leading-none">2</span>
+</button>
+<!-- Cart Action with Badge (3) & Slide-over Drawer Trigger -->
+<button aria-label="Shopping Bag" class="relative text-on-surface hover:text-secondary transition-colors duration-200 flex items-center" id="open-cart-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span class="absolute -top-1.5 -right-2 bg-secondary text-on-primary font-label-caps-sm text-[8px] h-3.5 w-3.5 flex items-center justify-center rounded-none leading-none" id="cart-counter-badge">3</span>
+</button>
+<!-- Client Account -->
+<a aria-label="Client Account" class="hidden sm:flex items-center text-on-surface hover:text-secondary transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</a>
+<!-- Mobile Menu Toggle Button -->
+<button aria-label="Toggle Menu" class="lg:hidden text-on-surface focus:outline-none" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer Collapse -->
+<div class="hidden lg:hidden border-t border-outline-variant/30 bg-surface px-margin py-6" id="mobile-nav-panel">
+<div class="flex flex-col space-y-4">
+<a class="text-primary font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] border-b border-primary pb-1 inline-block" href="index.html">Home</a>
+<a class="text-on-surface-variant font-label-caps-md text-label-caps-md uppercase tracking-[0.22em]" href="collections.html">Collections</a>
+<a class="text-on-surface-variant font-label-caps-md text-label-caps-md uppercase tracking-[0.22em]" href="about.html">About Us</a>
+<a class="text-on-surface-variant font-label-caps-md text-label-caps-md uppercase tracking-[0.22em]" href="contact.html">Contact Us</a>
+<div class="pt-4 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-on-surface-variant">Client Account</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-secondary">PKR Enabled</span>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- HERO BANNER SECTION -->
+<section class="relative w-full min-h-[85vh] lg:min-h-[92vh] flex items-end justify-start bg-surface-container overflow-hidden" id="home">
+<!-- Full-bleed background imagery -->
+<div class="absolute inset-0 w-full h-full">
+<img alt="BINASH IMPEX Autumn Winter Campaign featuring bespoke tailoring and camel overcoats in classical colonnade architecture" class="w-full h-full object-cover object-center filter brightness-[0.92]" src="assets/images/hero-campaign.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/30 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/50 via-transparent to-transparent"></div>
+</div>
+<!-- Architectural Hero Narrative Content -->
+<div class="relative z-10 w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl max-w-[1920px] mx-auto text-on-primary">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-3 border border-on-primary/30 px-3 py-1 mb-space-md backdrop-blur-md bg-primary/20">
+<span class="w-1.5 h-1.5 bg-secondary-fixed-dim"></span>
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.26em] uppercase text-surface-container-low">Couture Collection 2025</span>
+</div>
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero text-on-primary mb-space-md leading-none">
+            Elegance Beyond Ordinary.
+          </h1>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/90 font-light max-w-xl mb-space-lg leading-relaxed">
+            Artisanal tailoring and timeless contemporary silhouettes crafted from noble natural fibers for Pakistan and the world.
+          </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center justify-center bg-on-primary text-primary px-8 py-3.5 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase transition-all duration-300 hover:bg-secondary hover:text-on-primary" href="collections.html">
+              Explore Collection
+            </a>
+<a class="inline-flex items-center justify-center border border-on-primary/70 text-on-primary px-8 py-3.5 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase backdrop-blur-sm hover:bg-on-primary hover:text-primary transition-all duration-300" href="about.html">
+              Our Philosophy
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- BRAND INTRODUCTION (Archival Monograph) -->
+<section class="w-full py-space-xl lg:py-space-2xl bg-surface border-b border-outline-variant/30" id="about">
+<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<div class="lg:col-span-4 border-l border-primary pl-6">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">The Atelier Legacy</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-2">The Art of Timeless Elegance</h2>
+</div>
+<div class="lg:col-span-8 space-y-4">
+<p class="font-body-lg text-body-lg text-on-surface-variant font-light leading-relaxed">
+              Founded on the belief that clothing is personal architecture, BINASH IMPEX marries European sartorial discipline with the unrivaled textile richness of South Asia. Every garment is conceived with understated authority—rejecting ephemeral runway whims in favor of floating canvas chests, hand-turned lapels, and noble long-staple fibers.
+            </p>
+<div class="flex flex-wrap gap-8 pt-4">
+<div>
+<span class="block font-headline-sm text-headline-sm text-primary">100%</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Egyptian Giza &amp; Pima Cotton</span>
+</div>
+<div class="w-px h-10 bg-outline-variant/40 hidden sm:block"></div>
+<div>
+<span class="block font-headline-sm text-headline-sm text-primary">48 Hrs</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Hand Tailoring per Suit</span>
+</div>
+<div class="w-px h-10 bg-outline-variant/40 hidden sm:block"></div>
+<div>
+<span class="block font-headline-sm text-headline-sm text-primary">PKR</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Direct Atelier Value</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MEN'S & WOMEN'S COLLECTION PREVIEWS (Asymmetric Dual Split) -->
+<section class="w-full py-space-xl lg:py-space-2xl bg-surface-container-low" id="collections">
+<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="text-center max-w-xl mx-auto mb-space-xl">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">Dual Manifestos</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Curated For Distinction</h2>
+<div class="w-12 h-px bg-secondary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+<!-- Men's Card -->
+<div class="group relative bg-surface border border-outline-variant/40 flex flex-col justify-between overflow-hidden">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container-high">
+<img alt="Distinguished gentleman wearing custom BINASH IMPEX double-breasted charcoal tuxedo with peaked satin lapels" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105" src="assets/images/men-editorial.png"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/0 transition-colors duration-300"></div>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase">
+                Men's Sartorial
+              </div>
+</div>
+<div class="p-6 md:p-8 flex flex-col justify-between flex-grow">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-outline">Bespoke &amp; RTW</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-1 mb-3">Refined Masculine Tailoring</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 font-light">
+                  Structured shoulders, Italian cashmeres, and crisp two-ply Egyptian cotton shirts engineered for command.
+                </p>
+</div>
+<div>
+<a class="inline-flex items-center gap-3 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase text-primary border-b border-primary pb-1 group-hover:text-secondary group-hover:border-secondary transition-all" href="collections.html">
+<span>Discover Men's — From PKR 2,500</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Women's Card -->
+<div class="group relative bg-surface border border-outline-variant/40 flex flex-col justify-between overflow-hidden">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container-high">
+<img alt="Graceful woman walking in grand neoclassical hall wearing flowing champagne silk satin trench coat and ivory palazzo trousers" class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105" src="assets/images/women-editorial.png"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/0 transition-colors duration-300"></div>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase">
+                Women's Haute
+              </div>
+</div>
+<div class="p-6 md:p-8 flex flex-col justify-between flex-grow">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-outline">Silks &amp; Drapery</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-1 mb-3">Graceful Modern Silhouettes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 font-light">
+                  Architectural silk trench coats, bias-cut slips, and artisanal separates tailored to flow with effortless fluidity.
+                </p>
+</div>
+<div>
+<a class="inline-flex items-center gap-3 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase text-primary border-b border-primary pb-1 group-hover:text-secondary group-hover:border-secondary transition-all" href="collections.html">
+<span>Discover Women's — From PKR 2,500</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FEATURED PRODUCTS GRID (Strict PKR currency + Quick View Modal + Swatches) -->
+<section class="w-full py-space-xl lg:py-space-2xl bg-surface" id="products-grid">
+<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-outline-variant/30 pb-6">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">Curated Archival Releases</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Signature Editions</h2>
+</div>
+<div class="mt-4 md:mt-0 flex items-center space-x-6 text-on-surface-variant">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-primary">All (4)</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] hover:text-primary cursor-pointer transition-colors">Men</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] hover:text-primary cursor-pointer transition-colors">Women</span>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] hover:text-primary cursor-pointer transition-colors">Accessories</span>
+</div>
+</div>
+<!-- 4-Column Product Gallery -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+<!-- Product 1: Signature Bomber Jacket -->
+<div class="group flex flex-col bg-surface border border-outline-variant/30 transition-all duration-300 hover:border-primary">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High fashion studio product photo of a luxury charcoal wool and leather trim bomber jacket on an invisible mannequin with high-contrast editorial studio lighting and rich fabric textures" src="assets/images/cache/img_f40486a11f6f.jpg"/>
+<!-- Quick View Floating Button -->
+<button class="absolute inset-x-4 bottom-4 py-2.5 bg-surface/90 text-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-primary hover:text-on-primary text-center" onclick="openQuickView('Signature Bomber Jacket', 'PKR 9,500', 'Tailored from brushed Italian wool-blend melton with lambskin piping, gunmetal double zippers, and ribbed cashmere cuffs.', 'XS, S, M, L, XL, XXL', 'assets/images/cache/img_f40486a11f6f.jpg')">
+                Quick View
+              </button>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary uppercase">
+                Limited Edition
+              </div>
+</div>
+<div class="p-4 flex flex-col flex-grow justify-between">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Outerwear</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mt-1 mb-1">Signature Bomber Jacket</h4>
+<div class="font-body-md text-body-md text-primary font-medium mb-3">PKR 9,500</div>
+<!-- Size Pill Tags -->
+<div class="flex flex-wrap gap-1 mb-3">
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XS</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">S</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-primary text-primary font-label-caps-sm font-semibold">M</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">L</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XL</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XXL</span>
+</div>
+<!-- Color Swatches -->
+<div class="flex items-center space-x-2 mb-4">
+<span class="w-3.5 h-3.5 bg-neutral-900 border border-neutral-400" title="Onyx Noir"></span>
+<span class="w-3.5 h-3.5 bg-stone-700 border border-transparent" title="Charcoal"></span>
+<span class="w-3.5 h-3.5 bg-amber-900/60 border border-transparent" title="Espresso"></span>
+</div>
+</div>
+<button class="w-full py-2.5 bg-primary text-on-primary font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase hover:bg-neutral-800 transition-colors flex items-center justify-center space-x-2" onclick="addToBag('Signature Bomber Jacket', 9500, 'M', 'Onyx Noir', 'assets/images/cache/img_f40486a11f6f.jpg')">
+<span class="material-symbols-outlined text-[15px]">add_shopping_cart</span>
+<span>Add to Bag</span>
+</button>
+</div>
+</div>
+<!-- Product 2: Elegant Summer Dress -->
+<div class="group flex flex-col bg-surface border border-outline-variant/30 transition-all duration-300 hover:border-primary">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-end editorial fashion photography of an elegant flowing summer dress in golden champagne silk georgette with pleated bodice and delicate straps photographed against minimalist travertine stone walls" src="assets/images/cache/img_53fc8979a205.jpg"/>
+<!-- Quick View Floating Button -->
+<button class="absolute inset-x-4 bottom-4 py-2.5 bg-surface/90 text-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-primary hover:text-on-primary text-center" onclick="openQuickView('Elegant Summer Dress', 'PKR 7,000', 'Hand-draped pure silk georgette in champagne tone, featuring delicate French pin-tucks and breathable inner lining.', 'XS, S, M, L, XL', 'assets/images/cache/img_53fc8979a205.jpg')">
+                Quick View
+              </button>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary uppercase">
+                Atelier Silk
+              </div>
+</div>
+<div class="p-4 flex flex-col flex-grow justify-between">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Dresses</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mt-1 mb-1">Elegant Summer Dress</h4>
+<div class="font-body-md text-body-md text-primary font-medium mb-3">PKR 7,000</div>
+<!-- Size Pill Tags -->
+<div class="flex flex-wrap gap-1 mb-3">
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XS</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-primary text-primary font-label-caps-sm font-semibold">S</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">M</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">L</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XL</span>
+</div>
+<!-- Color Swatches -->
+<div class="flex items-center space-x-2 mb-4">
+<span class="w-3.5 h-3.5 bg-[#d9c7af] border border-neutral-400" title="Champagne Gold"></span>
+<span class="w-3.5 h-3.5 bg-stone-300 border border-transparent" title="Pearl White"></span>
+<span class="w-3.5 h-3.5 bg-neutral-900 border border-transparent" title="Midnight"></span>
+</div>
+</div>
+<button class="w-full py-2.5 bg-primary text-on-primary font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase hover:bg-neutral-800 transition-colors flex items-center justify-center space-x-2" onclick="addToBag('Elegant Summer Dress', 7000, 'S', 'Champagne Gold', 'assets/images/cache/img_53fc8979a205.jpg')">
+<span class="material-symbols-outlined text-[15px]">add_shopping_cart</span>
+<span>Add to Bag</span>
+</button>
+</div>
+</div>
+<!-- Product 3: Premium Oxford Shirt -->
+<div class="group flex flex-col bg-surface border border-outline-variant/30 transition-all duration-300 hover:border-primary">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Refined crisp men's luxury Oxford shirt in pristine Egyptian cotton, folded neatly with mother-of-pearl buttons in clean daylight studio setting with warm beige linen backdrop" src="assets/images/cache/img_c19d566339a7.jpg"/>
+<!-- Quick View Floating Button -->
+<button class="absolute inset-x-4 bottom-4 py-2.5 bg-surface/90 text-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-primary hover:text-on-primary text-center" onclick="openQuickView('Premium Oxford Shirt', 'PKR 4,500', 'Woven from 140/2 ply long-staple Egyptian cotton with real Australian mother-of-pearl buttons and single-needle tailoring.', 'S, M, L, XL, XXL', 'assets/images/cache/img_c19d566339a7.jpg')">
+                Quick View
+              </button>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary uppercase">
+                Core Wardrobe
+              </div>
+</div>
+<div class="p-4 flex flex-col flex-grow justify-between">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Tailored Shirts</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mt-1 mb-1">Premium Oxford Shirt</h4>
+<div class="font-body-md text-body-md text-primary font-medium mb-3">PKR 4,500</div>
+<!-- Size Pill Tags -->
+<div class="flex flex-wrap gap-1 mb-3">
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">S</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-primary text-primary font-label-caps-sm font-semibold">M</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">L</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XL</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XXL</span>
+</div>
+<!-- Color Swatches -->
+<div class="flex items-center space-x-2 mb-4">
+<span class="w-3.5 h-3.5 bg-blue-100 border border-neutral-400" title="Sky Celeste"></span>
+<span class="w-3.5 h-3.5 bg-white border border-neutral-300" title="Optic White"></span>
+<span class="w-3.5 h-3.5 bg-stone-700 border border-transparent" title="Charcoal"></span>
+</div>
+</div>
+<button class="w-full py-2.5 bg-primary text-on-primary font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase hover:bg-neutral-800 transition-colors flex items-center justify-center space-x-2" onclick="addToBag('Premium Oxford Shirt', 4500, 'M', 'Charcoal', 'assets/images/cache/img_c19d566339a7.jpg')">
+<span class="material-symbols-outlined text-[15px]">add_shopping_cart</span>
+<span>Add to Bag</span>
+</button>
+</div>
+</div>
+<!-- Product 4: Premium Co-ord Set -->
+<div class="group flex flex-col bg-surface border border-outline-variant/30 transition-all duration-300 hover:border-primary">
+<div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Monochrome luxury fashion shoot of a relaxed matching two-piece co-ord set in textured raw sand linen featuring relaxed architectural cut pants and a camp collar tunic" src="assets/images/cache/img_796596536980.jpg"/>
+<!-- Quick View Floating Button -->
+<button class="absolute inset-x-4 bottom-4 py-2.5 bg-surface/90 text-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-primary hover:text-on-primary text-center" onclick="openQuickView('Premium Co-ord Set', 'PKR 8,500', 'Relaxed-tailoring ensemble crafted from Irish flax linen and fine modal blend, ideal for high-summer sartorial ease.', 'XS, S, M, L, XL', 'assets/images/cache/img_796596536980.jpg')">
+                Quick View
+              </button>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary uppercase">
+                New Arrival
+              </div>
+</div>
+<div class="p-4 flex flex-col flex-grow justify-between">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline">Ensembles</span>
+<h4 class="font-title-editorial text-title-editorial text-primary mt-1 mb-1">Premium Co-ord Set</h4>
+<div class="font-body-md text-body-md text-primary font-medium mb-3">PKR 8,500</div>
+<!-- Size Pill Tags -->
+<div class="flex flex-wrap gap-1 mb-3">
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XS</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">S</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-primary text-primary font-label-caps-sm font-semibold">M</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">L</span>
+<span class="text-[9px] px-1.5 py-0.5 border border-outline-variant text-on-surface-variant font-label-caps-sm">XL</span>
+</div>
+<!-- Color Swatches -->
+<div class="flex items-center space-x-2 mb-4">
+<span class="w-3.5 h-3.5 bg-[#cfc5b4] border border-neutral-400" title="Desert Sand"></span>
+<span class="w-3.5 h-3.5 bg-neutral-800 border border-transparent" title="Carbon"></span>
+<span class="w-3.5 h-3.5 bg-emerald-950 border border-transparent" title="Deep Olive"></span>
+</div>
+</div>
+<button class="w-full py-2.5 bg-primary text-on-primary font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase hover:bg-neutral-800 transition-colors flex items-center justify-center space-x-2" onclick="addToBag('Premium Co-ord Set', 8500, 'M', 'Desert Sand', 'assets/images/cache/img_796596536980.jpg')">
+<span class="material-symbols-outlined text-[15px]">add_shopping_cart</span>
+<span>Add to Bag</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<a class="inline-block border border-primary px-10 py-3 text-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300" href="#">
+            View All Archival Garments
+          </a>
+</div>
+</div>
+</section>
+<!-- CRAFTSMANSHIP & FABRIC QUALITY SECTION -->
+<section class="w-full py-space-xl lg:py-space-2xl bg-surface-container-high border-y border-outline-variant/30">
+<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Master Artisan Image Feature -->
+<div class="lg:col-span-6 relative">
+<div class="relative aspect-[4/3] border border-outline-variant/40 bg-surface">
+<img alt="Macro studio photograph of master tailor hands hand-stitching the lapel of an ultra-luxurious double-breasted coat using golden silk thread in an Italian atelier" class="w-full h-full object-cover" src="assets/images/tailor-craft.png"/>
+<div class="absolute -bottom-4 -right-4 bg-primary text-on-primary p-4 hidden sm:block">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.26em] uppercase text-secondary-fixed">Sartoria Archive</span>
+<span class="block font-headline-sm text-headline-sm mt-0.5">Stitch by Stitch</span>
+</div>
+</div>
+</div>
+<!-- Editorial Craftsmanship Pillars -->
+<div class="lg:col-span-6 space-y-8 mt-8 lg:mt-0">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">The Atelier Creed</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-1">Disciplined Architecture, Noble Origins</h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light mt-3 leading-relaxed">
+                BINASH IMPEX rejects synthetic compromises. We commission exclusive fiber mills to spin textiles of exceptional drape, density, and natural resilience.
+              </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+<div class="border-t border-outline-variant/50 pt-3">
+<span class="font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase text-primary block mb-1">100% Noble Fibers</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Long-staple Egyptian Giza 87 cottons, combed Tasmanian merino, and hand-reeled Mulberry silks.</p>
+</div>
+<div class="border-t border-outline-variant/50 pt-3">
+<span class="font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase text-primary block mb-1">Floating Canvas</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Free-floating horsehair canvas interlinings that mold to the wearer's anatomy with heat and time.</p>
+</div>
+<div class="border-t border-outline-variant/50 pt-3">
+<span class="font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase text-primary block mb-1">Hand-Rolled Seams</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hand-turned silk lapel finishes and French interior bindings with zero raw thread exposure.</p>
+</div>
+<div class="border-t border-outline-variant/50 pt-3">
+<span class="font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase text-primary block mb-1">Bespoke Precision</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Patterned individually by senior master tailors for effortless posture and timeless balance.</p>
+</div>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-3 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase text-primary border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-all" href="#contact">
+<span>Book a Private Atelier Consultation</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- NEWSLETTER SUBSCRIPTION SECTION -->
+<section class="w-full py-space-xl bg-surface border-b border-outline-variant/30">
+<div class="max-w-2xl mx-auto px-margin text-center">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-secondary">Private Correspondence</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-1 mb-3">Join the World of BINASH IMPEX</h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light mb-8">
+          Receive confidential previews of forthcoming seasonal capsules, private trunk show appointments, and archival curation notes.
+        </p>
+<form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto" onsubmit="event.preventDefault(); alert('Thank you for subscribing to the BINASH IMPEX Salon.');">
+<input class="flex-grow bg-surface border border-outline-variant px-4 py-3 text-body-md font-body-md text-on-surface focus:outline-none focus:border-primary placeholder:text-outline/70" placeholder="Enter your official email address" required="" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase hover:bg-neutral-800 transition-colors whitespace-nowrap" type="submit">
+            Subscribe to Salon
+          </button>
+</form>
+<span class="block mt-3 text-[10px] font-label-caps-sm uppercase tracking-[0.18em] text-outline">Uncompromising Discretion Assured • Opt Out Anytime</span>
+</div>
+</section>
+</main>
+<!-- INTERACTIVE SLIDE-OVER CART DRAWER -->
+<div class="fixed inset-0 z-50 pointer-events-none" id="cart-drawer-container">
+<!-- Backdrop overlay -->
+<div class="absolute inset-0 bg-primary/40 opacity-0 pointer-events-none backdrop-blur-xs" id="cart-backdrop" onclick="closeCart()"></div>
+<!-- Drawer Panel -->
+<aside class="absolute top-0 right-0 bottom-0 w-full max-w-md bg-surface border-l border-outline-variant/40 shadow-2xl translate-x-full pointer-events-auto flex flex-col justify-between" id="cart-drawer">
+<!-- Drawer Header -->
+<div class="px-6 py-5 border-b border-outline-variant/30 flex items-center justify-between">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-secondary">Your Sartorial Bag</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Archival Order</h3>
+</div>
+<button aria-label="Close Bag" class="text-on-surface hover:text-secondary p-1" onclick="closeCart()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<!-- Drawer Item List -->
+<div class="flex-grow overflow-y-auto px-6 py-4 space-y-6 divide-y divide-outline-variant/20" id="cart-items-wrapper">
+<!-- Pre-populated item 1 -->
+<div class="pt-4 flex gap-4">
+<div class="w-20 h-24 bg-surface-container-high flex-shrink-0 border border-outline-variant/30 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Refined crisp men's luxury Oxford shirt in charcoal Egyptian cotton, close-up with collar and tailored placket" src="assets/images/cache/img_e4608c8c780d.jpg"/>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h5 class="font-title-editorial text-[16px] text-primary">Premium Oxford Shirt</h5>
+<button aria-label="Remove item" class="text-outline hover:text-error transition-colors" onclick="removeCartItem(this)">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.16em]">Size M | Charcoal</p>
+<div class="font-body-sm text-body-sm text-primary font-medium mt-1">1 × PKR 4,500</div>
+</div>
+<!-- Quantity Controls -->
+<div class="flex items-center space-x-3 mt-2">
+<div class="flex items-center border border-outline-variant/60">
+<button class="px-2 py-0.5 text-on-surface hover:bg-surface-container" onclick="updateQty(this, -1)">-</button>
+<span class="px-2 font-label-caps-sm text-label-caps-sm item-qty">1</span>
+<button class="px-2 py-0.5 text-on-surface hover:bg-surface-container" onclick="updateQty(this, 1)">+</button>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm text-outline tracking-wider">PKR 4,500</span>
+</div>
+</div>
+</div>
+<!-- Pre-populated item 2 -->
+<div class="pt-4 flex gap-4">
+<div class="w-20 h-24 bg-surface-container-high flex-shrink-0 border border-outline-variant/30 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Silk georgette flowing garment fabric texture in golden champagne folded neatly with haute couture finish" src="assets/images/cache/img_5eaeff66ecc2.jpg"/>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h5 class="font-title-editorial text-[16px] text-primary">Elegant Summer Dress</h5>
+<button aria-label="Remove item" class="text-outline hover:text-error transition-colors" onclick="removeCartItem(this)">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<p class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.16em]">Size S | Champagne Gold</p>
+<div class="font-body-sm text-body-sm text-primary font-medium mt-1">1 × PKR 7,000</div>
+</div>
+<!-- Quantity Controls -->
+<div class="flex items-center space-x-3 mt-2">
+<div class="flex items-center border border-outline-variant/60">
+<button class="px-2 py-0.5 text-on-surface hover:bg-surface-container" onclick="updateQty(this, -1)">-</button>
+<span class="px-2 font-label-caps-sm text-label-caps-sm item-qty">1</span>
+<button class="px-2 py-0.5 text-on-surface hover:bg-surface-container" onclick="updateQty(this, 1)">+</button>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm text-outline tracking-wider">PKR 7,000</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Footer with Subtotals & Promo -->
+<div class="px-6 py-5 border-t border-outline-variant/40 bg-surface-container-low space-y-4">
+<!-- Promo code input -->
+<div class="flex gap-2">
+<input class="flex-grow bg-surface border border-outline-variant/70 px-3 py-1.5 font-label-caps-sm text-label-caps-sm uppercase tracking-[0.15em] focus:outline-none focus:border-primary" placeholder="Privilege Code / Atelier VIP" type="text"/>
+<button class="px-4 py-1.5 border border-primary text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] hover:bg-primary hover:text-on-primary transition-colors">Apply</button>
+</div>
+<div class="space-y-1.5 text-body-sm font-body-sm pt-2 border-t border-outline-variant/30">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span class="font-medium text-primary" id="cart-subtotal">PKR 11,500</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-secondary font-medium">Complimentary Nationwide &amp; Global Courier</span>
+</div>
+<div class="flex justify-between text-primary font-medium text-body-md pt-2 border-t border-outline-variant/40">
+<span>Total Value</span>
+<span class="font-semibold text-headline-sm" id="cart-total">PKR 11,500</span>
+</div>
+</div>
+<button class="w-full py-3.5 bg-primary text-on-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase hover:bg-neutral-800 transition-colors flex items-center justify-center space-x-2" onclick="alert('Proceeding to Encrypted Private Checkout with Bank Alfalah &amp; International Gateway.');">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Proceed to Secure Checkout</span>
+</button>
+<p class="text-center font-label-caps-sm text-[9px] text-outline tracking-[0.18em] uppercase">
+          Taxes calculated at dispatch • Archival preservation applied
+        </p>
+</div>
+</aside>
+</div>
+<!-- QUICK VIEW MODAL DIALOG -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/60 backdrop-blur-sm opacity-0 pointer-events-none" id="quickview-modal">
+<div class="relative w-full max-w-2xl bg-surface border border-outline-variant/50 p-6 md:p-8 max-h-[90vh] overflow-y-auto">
+<button aria-label="Close dialog" class="absolute top-4 right-4 text-on-surface hover:text-secondary p-1" onclick="closeQuickView()">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-2">
+<div class="aspect-[4/5] bg-surface-container flex items-center justify-center border border-outline-variant/30">
+<div class="p-6 text-center text-outline">
+<span class="material-symbols-outlined text-[48px] mb-2">inventory_2</span>
+<p class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em]">Archival Silhouette Crop</p>
+</div>
+</div>
+<div class="flex flex-col justify-between">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.22em] text-secondary">Bespoke Curation</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-1" id="qv-title">Product Title</h3>
+<div class="font-headline-sm text-headline-sm text-primary mt-2" id="qv-price">PKR 0</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4 font-light leading-relaxed" id="qv-desc">
+              Description notes...
+            </p>
+<div class="mt-6">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-outline block mb-2">Available Sizes</span>
+<div class="flex flex-wrap gap-1.5" id="qv-sizes">
+<!-- Injected via JS -->
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4 border-t border-outline-variant/30 flex gap-3">
+<button class="flex-grow py-3 bg-primary text-on-primary font-label-caps-md text-label-caps-md uppercase tracking-[0.2em] hover:bg-neutral-800 transition-colors" onclick="addToBagFromQV()">
+              Add to Private Bag
+            </button>
+<button class="px-4 py-3 border border-outline-variant font-label-caps-md text-label-caps-md uppercase tracking-[0.2em]" onclick="closeQuickView()">
+              Dismiss
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- PROFESSIONAL LUXURY FOOTER (Shared Component Anchor) -->
+<footer class="w-full bg-surface-container-low border-t border-outline-variant/40" id="contact">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
+<!-- Brand & Maison Heritage Column -->
+<div class="md:col-span-4 space-y-4">
+<a class="block" href="#">
+<img alt="BINASH IMPEX" class="h-9 w-auto object-contain" src="assets/images/logo.png"/>
+</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light max-w-sm leading-relaxed">
+          Haute couture atelier dedicated to architectural cutting, noble natural textiles, and bespoke tailoring. Rooted in Lahore and Islamabad, serving discerning clients worldwide.
+        </p>
+<div class="pt-2 text-on-surface-variant font-body-sm text-body-sm space-y-1">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+<span>Concierge: +92 (42) 3575-8890</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">chat</span>
+<a class="hover:text-primary underline" href="https://wa.me/" target="_blank">Direct WhatsApp VIP Support</a>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>Gulberg III Atelier, Lahore &amp; F-7 Diplomatic Salon, Islamabad</span>
+</div>
+</div>
+</div>
+<!-- Main Navigation Anchors -->
+<div class="md:col-span-2 space-y-3">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-primary block border-b border-outline-variant/50 pb-2">Navigation</span>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+<li><a class="hover:text-primary transition-colors" href="collections.html">Collections</a></li>
+<li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="bespoke.html">Private Client Salons</a></li>
+</ul>
+</div>
+<!-- Client Services & Curations -->
+<div class="md:col-span-3 space-y-3">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-primary block border-b border-outline-variant/50 pb-2">Client Services</span>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="bespoke.html">Bespoke Appointments</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Made-to-Measure Protocol</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Care &amp; Provenance Archiving</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Complimentary Global Delivery</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Exchange &amp; Guarantee Terms</a></li>
+</ul>
+</div>
+<!-- Currency & Disclosures -->
+<div class="md:col-span-3 space-y-4">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.26em] text-primary block border-b border-outline-variant/50 pb-2">Maison Ledger</span>
+<div class="p-4 bg-surface border border-outline-variant/40 space-y-2">
+<div class="flex items-center justify-between font-label-caps-sm text-label-caps-sm">
+<span class="text-outline uppercase tracking-wider">Settlement Currency</span>
+<span class="font-semibold text-primary">PKR (Pakistani Rupee)</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant leading-snug">
+            All prices are quoted inclusive of applicable luxury excise and atelier preservation. Official transactions processed through licensed high-value domestic gateways.
+          </p>
+</div>
+<div class="flex items-center space-x-4 text-outline font-label-caps-sm text-[10px] tracking-widest uppercase">
+<span>VISA</span>
+<span>MASTERCARD</span>
+<span>PAYPAK</span>
+<span>UNIONPAY</span>
+<span>WIRE</span>
+</div>
+</div>
+</div>
+<!-- Archival Copyright Sub-tier -->
+<div class="w-full border-t border-outline-variant/30 py-6 px-margin md:px-margin-tablet lg:px-margin-desktop max-w-[1920px] mx-auto flex flex-col md:flex-row items-center justify-between font-label-caps-sm text-label-caps-sm text-outline tracking-[0.22em] uppercase">
+<div>
+        © 2025 BINASH IMPEX HAUTE COUTURE. ALL RIGHTS RESERVED. ARCHIVAL PRESERVATION APPLIED.
+      </div>
+<div class="mt-3 md:mt-0 flex space-x-6">
+<a class="hover:text-primary transition-colors" href="#">Privacy &amp; Disclosures</a>
+<a class="hover:text-primary transition-colors" href="#">Legal Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Security Protocol</a>
+</div>
+</div>
+</footer>
+<!-- JAVASCRIPT CONTROLLERS FOR CART, QUICKVIEW, AND MOBILE NAV -->
+<script>
+    // Cart Slide-over Drawer Controls
+    const cartContainer = document.getElementById('cart-drawer-container');
+    const cartDrawer = document.getElementById('cart-drawer');
+    const cartBackdrop = document.getElementById('cart-backdrop');
+    const openCartBtn = document.getElementById('open-cart-btn');
+
+    function openCart() {
+      cartContainer.classList.remove('pointer-events-none');
+      cartBackdrop.classList.remove('opacity-0', 'pointer-events-none');
+      cartBackdrop.classList.add('opacity-100', 'pointer-events-auto');
+      cartDrawer.classList.remove('translate-x-full');
+      cartDrawer.classList.add('translate-x-0');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCart() {
+      cartDrawer.classList.remove('translate-x-0');
+      cartDrawer.classList.add('translate-x-full');
+      cartBackdrop.classList.remove('opacity-100', 'pointer-events-auto');
+      cartBackdrop.classList.add('opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        cartContainer.classList.add('pointer-events-none');
+        document.body.style.overflow = '';
+      }, 400);
+    }
+
+    if (openCartBtn) {
+      openCartBtn.addEventListener('click', openCart);
+    }
+
+    // Add to Bag Simulation
+    let cartTotalCount = 3;
+    function addToBag(title, price, size, color, imageSrc) {
+      cartTotalCount++;
+      const badge = document.getElementById('cart-counter-badge');
+      if (badge) badge.innerText = cartTotalCount;
+
+      const itemsWrapper = document.getElementById('cart-items-wrapper');
+      const formattedPrice = 'PKR ' + price.toLocaleString();
+
+      const newItem = document.createElement('div');
+      newItem.className = 'pt-4 flex gap-4';
+      newItem.innerHTML = `
+        <div class="w-20 h-24 bg-surface-container-high flex-shrink-0 border border-outline-variant/30 overflow-hidden">
+          <img class="w-full h-full object-cover" src="${imageSrc}" alt="${title}">
+        </div>
+        <div class="flex-grow flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start">
+              <h5 class="font-title-editorial text-[16px] text-primary">${title}</h5>
+              <button onclick="removeCartItem(this)" class="text-outline hover:text-error transition-colors" aria-label="Remove item">
+                <span class="material-symbols-outlined text-[16px]">close</span>
+              </button>
+            </div>
+            <p class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase tracking-[0.16em]">Size ${size} | ${color}</p>
+            <div class="font-body-sm text-body-sm text-primary font-medium mt-1">1 × ${formattedPrice}</div>
+          </div>
+          <div class="flex items-center space-x-3 mt-2">
+            <div class="flex items-center border border-outline-variant/60">
+              <button class="px-2 py-0.5 text-on-surface hover:bg-surface-container" onclick="updateQty(this, -1)">-</button>
+              <span class="px-2 font-label-caps-sm text-label-caps-sm item-qty">1</span>
+              <button class="px-2 py-0.5 text-on-surface hover:bg-surface-container" onclick="updateQty(this, 1)">+</button>
+            </div>
+            <span class="font-label-caps-sm text-label-caps-sm text-outline tracking-wider">${formattedPrice}</span>
+          </div>
+        </div>
+      `;
+      itemsWrapper.prepend(newItem);
+      openCart();
+    }
+
+    function removeCartItem(btn) {
+      const itemRow = btn.closest('.pt-4');
+      if (itemRow) {
+        itemRow.remove();
+        cartTotalCount = Math.max(0, cartTotalCount - 1);
+        const badge = document.getElementById('cart-counter-badge');
+        if (badge) badge.innerText = cartTotalCount;
+      }
+    }
+
+    function updateQty(btn, change) {
+      const qtySpan = btn.parentElement.querySelector('.item-qty');
+      let current = parseInt(qtySpan.innerText, 10);
+      current = Math.max(1, current + change);
+      qtySpan.innerText = current;
+    }
+
+    // Quick View Modal Controls
+    const qvModal = document.getElementById('quickview-modal');
+    let currentQVTitle = '';
+    let currentQVPrice = '';
+    let currentQVImage = '';
+
+    function openQuickView(title, price, desc, sizesStr, imageSrc) {
+      currentQVTitle = title;
+      currentQVPrice = price;
+      currentQVImage = imageSrc;
+      document.getElementById('qv-title').innerText = title;
+      document.getElementById('qv-price').innerText = price;
+      document.getElementById('qv-desc').innerText = desc;
+
+      const sizesContainer = document.getElementById('qv-sizes');
+      sizesContainer.innerHTML = '';
+      const sizes = sizesStr.split(', ');
+      sizes.forEach(s => {
+        const span = document.createElement('span');
+        span.className = 'px-2.5 py-1 border border-outline-variant text-on-surface font-label-caps-sm text-label-caps-sm hover:border-primary cursor-pointer';
+        span.innerText = s;
+        sizesContainer.appendChild(span);
+      });
+
+      qvModal.classList.remove('opacity-0', 'pointer-events-none');
+      qvModal.classList.add('opacity-100', 'pointer-events-auto');
+    }
+
+    function closeQuickView() {
+      qvModal.classList.remove('opacity-100', 'pointer-events-auto');
+      qvModal.classList.add('opacity-0', 'pointer-events-none');
+    }
+
+    function addToBagFromQV() {
+      closeQuickView();
+      addToBag(currentQVTitle, 8000, 'Standard', 'Noir', currentQVImage);
+    }
+
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNavPanel = document.getElementById('mobile-nav-panel');
+    if (mobileMenuBtn && mobileNavPanel) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileNavPanel.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body></html>

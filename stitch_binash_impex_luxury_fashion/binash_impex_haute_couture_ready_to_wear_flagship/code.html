@@ -1,0 +1,793 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>BINASH IMPEX — Haute Couture &amp; Archival Ready-to-Wear</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface": "#fbf9f5",
+            "surface-dim": "#dbdad6",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#30312e",
+            "surface-bright": "#fbf9f5",
+            "secondary-fixed-dim": "#e0c298",
+            "secondary": "#725b38",
+            "background": "#fbf9f5",
+            "surface-container-low": "#f5f3ef",
+            "on-secondary-container": "#78603e",
+            "on-error": "#ffffff",
+            "surface-container-high": "#eae8e4",
+            "on-secondary": "#ffffff",
+            "inverse-primary": "#c9c6c5",
+            "surface-tint": "#5f5e5e",
+            "on-surface-variant": "#444748",
+            "tertiary": "#000000",
+            "primary-container": "#1c1b1b",
+            "on-tertiary-fixed": "#1d1b18",
+            "on-secondary-fixed-variant": "#584323",
+            "secondary-fixed": "#fedeb2",
+            "surface-container-highest": "#e4e2de",
+            "surface-variant": "#e4e2de",
+            "on-surface": "#1b1c1a",
+            "outline": "#747878",
+            "outline-variant": "#c4c7c7",
+            "on-tertiary-container": "#87837f",
+            "surface-container": "#efeeea",
+            "on-background": "#1b1c1a",
+            "inverse-on-surface": "#f2f0ed",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#cbc5c1",
+            "primary-fixed": "#e5e2e1",
+            "primary-fixed-dim": "#c9c6c5",
+            "on-primary-fixed": "#1c1b1b",
+            "on-primary-fixed-variant": "#474646",
+            "on-primary-container": "#858383",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed": "#281800",
+            "tertiary-fixed": "#e7e1dc",
+            "error": "#ba1a1a",
+            "primary": "#000000",
+            "error-container": "#ffdad6",
+            "secondary-container": "#fedeb2",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#1d1b18",
+            "on-tertiary-fixed-variant": "#494643"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-lg": "2rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "5rem",
+            "space-2xl": "6rem",
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "margin-tablet": "3rem",
+            "gutter-desktop": "2.5rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "display-hero": ["Playfair Display", "serif"],
+            "body-sm": ["Hanken Grotesk", "sans-serif"],
+            "body-md": ["Hanken Grotesk", "sans-serif"],
+            "label-caps-lg": ["Hanken Grotesk", "sans-serif"],
+            "headline-sm": ["Playfair Display", "serif"],
+            "label-caps-md": ["Hanken Grotesk", "sans-serif"],
+            "label-caps-sm": ["Hanken Grotesk", "sans-serif"],
+            "display-hero-mobile": ["Playfair Display", "serif"],
+            "title-editorial": ["Playfair Display", "serif"],
+            "body-lg": ["Hanken Grotesk", "sans-serif"],
+            "headline-lg-mobile": ["Playfair Display", "serif"],
+            "headline-md": ["Playfair Display", "serif"],
+            "headline-lg": ["Playfair Display", "serif"]
+          },
+          "fontSize": {
+            "display-hero": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "label-caps-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.18em", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-caps-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.22em", "fontWeight": "500" }],
+            "label-caps-sm": ["9px", { "lineHeight": "12px", "letterSpacing": "0.26em", "fontWeight": "600" }],
+            "display-hero-mobile": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "title-editorial": ["20px", { "lineHeight": "28px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "body-lg": ["17px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300" }],
+            "headline-lg-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.015em", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .custom-hairline {
+      border-color: rgba(196, 199, 199, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed overflow-x-hidden">
+<!-- TOP NOTIFICATION / CURRENCY BAR -->
+<div class="border-b border-outline-variant/30 bg-surface-container-low text-on-surface-variant font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase py-2 px-margin-tablet lg:px-margin-desktop">
+<div class="max-w-[1920px] mx-auto flex items-center justify-between">
+<div class="flex items-center space-x-6">
+<span class="flex items-center gap-1.5 text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span>
+          COMPLIMENTARY WHITE-GLOVE ARCHIVAL DELIVERY WORLDWIDE
+        </span>
+</div>
+<div class="flex items-center space-x-6">
+<div class="flex items-center space-x-2">
+<span class="">CURRENCY:</span>
+<select class="bg-transparent border-0 text-on-surface font-label-caps-sm text-label-caps-sm p-0 pr-4 focus:ring-0 cursor-pointer">
+<option value="USD">USD ($)</option>
+<option value="EUR">EUR (€)</option>
+<option value="GBP">GBP (£)</option>
+</select>
+</div>
+<span class="text-outline-variant">|</span>
+<a class="hover:text-primary transition-colors" href="#concierge">ATELIER CONTACT: +44 (0) 20 7946 0912</a>
+</div>
+</div>
+</div>
+<!-- SHARED COMPONENT: TopNavBar -->
+<header class="bg-surface/95 backdrop-blur-sm docked full-width top-0 sticky z-50 border-b border-outline-variant/30">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
+<!-- Brand Logo / Identity -->
+<div class="flex items-center gap-8">
+<a class="flex items-center group" href="#top">
+<img alt="BINASH IMPEX Luxury Logo" class="h-8 md:h-10 w-auto object-contain transition-opacity duration-300 group-hover:opacity-80" src="https://lh3.googleusercontent.com/aida/ALJJyrBiLj-8tHRPMMsPCvHJ4faWGk7x3uD0LksnEm_VYioCnGxRdqKAMsZ4gSj-rPC0-c7g6MuvlFBCTVfmsJfrUw3Tpj0LaGzUEyDmC0u04lerXN0pRW0i3k1hf7xcuGh-vNMzKGTHUu0j09L6-1JMKs64QPGxspul3ZXstPAjjYa6lTMLxyg0Nkbdv_uNN5JSJ_kEy_rLLxSkoEM7knaQn5Rdi0u0QfejvB_Di4VMPoASjw">
+</a>
+</div>
+<!-- Navigation Links -->
+<nav class="hidden lg:flex items-center space-x-8 xl:space-x-10">
+<!-- Home / Current semantic anchor -->
+<a class="text-primary border-b border-primary pb-1 tracking-[0.22em] uppercase font-label-caps-md text-label-caps-md transition-all duration-300" href="#top">
+          Home
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#collections">
+          Collections
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#men">
+          Men
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#women">
+          Women
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#heritage">
+          About Us
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#craft" title="Atelier Craftsmanship &amp; Heritage Story">
+          Our Craft
+        </a>
+<a class="text-on-surface-variant hover:text-primary tracking-[0.22em] uppercase transition-colors duration-200 font-label-caps-md text-label-caps-md" href="#contact">
+          Contact
+        </a>
+</nav>
+<!-- Trailing Primary Action & Icon Actions -->
+<div class="flex items-center space-x-5 md:space-x-7">
+<a class="hidden sm:inline-block font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase text-secondary hover:text-primary transition-colors border border-secondary/40 hover:border-primary px-3 py-1.5" href="#concierge">
+          Private Client
+        </a>
+<!-- Action: Payments / Currency indicator -->
+<button aria-label="Payments &amp; Secure Checkout" class="text-on-surface hover:text-secondary transition-colors p-1" type="button">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</button>
+<!-- Action: Search -->
+<button aria-label="Search Collection" class="text-on-surface hover:text-secondary transition-colors p-1" type="button">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<!-- Action: Person / Profile -->
+<button aria-label="Client Account" class="text-on-surface hover:text-secondary transition-colors p-1" type="button">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</button>
+<!-- Action: Shopping Bag with counter -->
+<button aria-label="Shopping Bag" class="text-on-surface hover:text-secondary transition-colors p-1 relative flex items-center" type="button">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary font-label-caps-sm text-[8px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</button>
+</div>
+</div>
+</header>
+<!-- HERO SECTION: FULL-WIDTH CINEMATIC EDITORIAL -->
+<section class="relative w-full h-[92vh] min-h-[680px] bg-primary-container overflow-hidden flex items-center">
+<!-- Hero Background Image -->
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.05]" data-alt="A cinematic haute couture fashion campaign shot of a man and woman in bespoke tailored wool overcoats standing amidst monumental classical marble pillars bathed in warm late afternoon sunlight. The man wears a structured double-breasted obsidian cashmere coat and turtleneck, while the woman radiates in an elegant camel wrap coat over a silk ivory gown. High editorial fashion photography with warm amber shadows and timeless regal architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsdrOHkNvSk1853bdYE2hW9uBJ8o1faHs2XD-77_7KYjdHyb5yDW309sWBzr2CxPiFwSqZp1yyjrtEO2rtLvd9EErO5GyTLISXNZ5Ly2A_T9D9jMqcIswId-I0Uu8H54pqQxz_UATidTN2wGlTuSH2LgmN4yVxy7IE97Y5lCNvP8UwzDgyiOW2JVeIknAs2wbQTHhf6Dhtwj0RXNySWfoOcV8Fqia24PyC1RcbmRPj">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-primary/30"></div>
+</div>
+<!-- Editorial Content Overlay -->
+<div class="relative z-10 w-full max-w-[1920px] mx-auto px-margin-tablet lg:px-margin-desktop py-space-xl flex flex-col justify-end h-full">
+<div class="max-w-3xl mb-space-lg">
+<!-- Overhead Kicker -->
+<div class="flex items-center gap-3 mb-4">
+<span class="w-8 h-[1px] bg-secondary-fixed"></span>
+<p class="font-label-caps-lg text-label-caps-lg tracking-[0.26em] uppercase text-secondary-fixed">
+            THE AUTUMN / WINTER ARCHIVE
+          </p>
+</div>
+<!-- Headline -->
+<h1 class="font-display-hero text-headline-lg-mobile md:text-display-hero text-on-primary tracking-tight leading-[1.08] mb-6">
+          Elevate Your Style.<br>Define Your Legacy.
+        </h1>
+<!-- Supporting Copy -->
+<p class="font-body-lg text-body-lg text-surface-container-low max-w-xl font-light mb-10 leading-relaxed">
+          Discover timeless fashion crafted with elegance, quality and uncompromising attention to detail for the world's most discerning wardrobes.
+        </p>
+<!-- CTA Buttons -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6">
+<a class="inline-flex items-center justify-center bg-primary text-on-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase px-8 py-4 border border-secondary transition-all duration-300 hover:bg-secondary hover:text-on-primary" href="#collections">
+            EXPLORE COLLECTIONS
+            <span class="material-symbols-outlined text-[16px] ml-2">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center bg-transparent text-on-primary border border-surface/50 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase px-8 py-4 transition-all duration-300 hover:border-on-primary hover:bg-surface/10" href="#heritage">
+            DISCOVER OUR STORY
+          </a>
+</div>
+</div>
+<!-- Architectural Monogram Plaque Footnote -->
+<div class="pt-6 border-t border-surface/20 flex flex-wrap items-center justify-between text-surface-container-low font-label-caps-sm text-label-caps-sm tracking-[0.2em] uppercase">
+<div class="flex items-center space-x-6">
+<span class="">ATELIER EDITION: N° 088/250</span>
+<span class="hidden md:inline text-surface-dim">•</span>
+<span class="hidden md:inline">100% COMBED VICUÑA &amp; NOBLE CASHMERE</span>
+</div>
+<div class="flex items-center space-x-4">
+<span class="">MILAN — LONDON — GENEVA — NEW YORK</span>
+</div>
+</div>
+</div>
+</section>
+<!-- BRAND INTRODUCTION & ARCHITECTURAL PILLARS -->
+<section class="w-full py-space-2xl px-margin-tablet lg:px-margin-desktop bg-surface max-w-[1920px] mx-auto border-b border-outline-variant/30" id="heritage">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left Narrative Column -->
+<div class="lg:col-span-5 pr-0 lg:pr-8">
+<div class="inline-block border border-secondary/30 px-3 py-1 mb-4">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.26em] uppercase">MAISON HERITAGE</span>
+</div>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-primary leading-tight mb-6">
+          The Art of Timeless Elegance
+        </h2>
+<div class="w-12 h-[1px] bg-primary mb-8"></div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6 font-normal">
+          Founded with an uncompromising commitment to sartorial perfection, BINASH IMPEX stands at the pinnacle of modern tailoring. We merge century-old European atelier craftsmanship with architectural silhouettes designed for leaders, connoisseurs, and international clientele.
+        </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant/80 leading-relaxed mb-8">
+          Every creation is an archival study in proportion, constructed from rare hand-selected fibers sourced exclusively from historic Italian and Scottish mills.
+        </p>
+<div class="border-l-2 border-secondary pl-5 py-1">
+<p class="font-title-editorial text-title-editorial italic text-primary">
+            "True luxury does not clamor for attention; it commands through silent authority and faultless cut."
+          </p>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.2em] mt-2 block">
+            — Atelier Master Tailor, Binash Impex
+          </span>
+</div>
+</div>
+<!-- Right 3-Pillar Architectural Bento Grid -->
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 lg:pt-0">
+<!-- Pillar 1 -->
+<div class="border border-outline-variant/40 bg-surface-container-low p-8 flex flex-col justify-between transition-colors hover:border-primary">
+<div>
+<span class="font-label-caps-md text-label-caps-md text-secondary tracking-[0.2em] mb-4 block">PILLAR 01</span>
+<div class="h-10 w-10 flex items-center justify-center mb-6 text-primary border border-outline-variant">
+<span class="material-symbols-outlined text-[22px]">architecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Master Atelier Tailoring</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Full floating canvas construction, hand-milled lapels, and bespoke silhouettes engineered over 48 hours of artisanal precision.
+            </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between text-secondary">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.2em]">SPECS &amp; CRAFT</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="border border-outline-variant/40 bg-surface-container-low p-8 flex flex-col justify-between transition-colors hover:border-primary">
+<div>
+<span class="font-label-caps-md text-label-caps-md text-secondary tracking-[0.2em] mb-4 block">PILLAR 02</span>
+<div class="h-10 w-10 flex items-center justify-center mb-6 text-primary border border-outline-variant">
+<span class="material-symbols-outlined text-[22px]">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Noble Natural Fibers</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Grade-A Mongolian Cashmere, Italian Super 160s Worsted Wool, and fluid Mulberry silk selected for peerless drape and thermal intelligence.
+            </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between text-secondary">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.2em]">FIBER ORIGINS</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="border border-outline-variant/40 bg-surface-container-low p-8 flex flex-col justify-between transition-colors hover:border-primary">
+<div>
+<span class="font-label-caps-md text-label-caps-md text-secondary tracking-[0.2em] mb-4 block">PILLAR 03</span>
+<div class="h-10 w-10 flex items-center justify-center mb-6 text-primary border border-outline-variant">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Archival Longevity</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Every garment is issued with an individual serial registration number, provenance certificate, and lifetime restorative care privileges.
+            </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between text-secondary">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.2em]">ARCHIVE POLICY</span>
+<span class="material-symbols-outlined text-[16px]">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FEATURED COLLECTIONS EDITORIAL SPLIT GRID -->
+<section class="w-full py-space-2xl px-margin-tablet lg:px-margin-desktop bg-surface-container-low max-w-[1920px] mx-auto" id="collections">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+<div>
+<p class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.26em] uppercase mb-2">CURATED EXHIBITION</p>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-primary">Featured Seasonal Portfolios</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md mt-4 md:mt-0 font-normal">
+        Distinct narratives in tailored wool, architectural silk, and relaxed pure cashmere created for transitional elegance.
+      </p>
+</div>
+<!-- Main Dual Split: Men vs Women -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop mb-12">
+<!-- Men's Collection Column -->
+<div class="lg:col-span-6 group relative border border-outline-variant/40 bg-surface flex flex-col justify-between overflow-hidden" id="men">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial portrait of a distinguished gentleman wearing an impeccably tailored dark charcoal double-breasted tuxedo overcoat with satin peak lapels. Moody architectural dark background with subdued ambient light emphasizing the fine matte wool weave, classic gold wristwatch, and sharp masculine tailoring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIp4bmA4aFXvtW4vKESGybaxMmyAdFswH_L0LGDfKx6HLLAFSJMs-QS8-8gPsnNVKpfu6NwpJDomv4q4kj_T1p5ZV8ZtfvQ_JZH7RE3nu8KhYpdA-6Nz8WR4giD1mx8PWOm9iF46QRxCuCgQqcCtm8KPZiOQX4FoKMJmyKJKPnxE0fpyjWZJANq3ZBkRQEYv3kq1veDHm46yg6Ckpk18jguV4ssET58iZ2qDW1ZmkV">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+<div class="absolute bottom-6 left-6 right-6 text-on-primary">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.26em] text-secondary-fixed uppercase block mb-1">MASCULINE BESPOKE</span>
+<h3 class="font-headline-sm text-headline-md text-on-primary mb-2">Men's Archival Collection</h3>
+<p class="font-body-sm text-body-sm text-surface-bright/90 mb-4 max-w-sm">Sartorial Power &amp; Bespoke Overcoats crafted from Super 160s Merino and Double-Faced Cashmere.</p>
+<a class="inline-flex items-center gap-2 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase text-on-primary border-b border-secondary pb-1 group-hover:text-secondary-fixed transition-colors" href="#archival-coat-detail" title="View Archival Cashmere Coat Specimen">EXPLORE COAT &amp; ARCHIVE<span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<!-- Women's Collection Column -->
+<div class="lg:col-span-6 group relative border border-outline-variant/40 bg-surface flex flex-col justify-between overflow-hidden" id="women">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Full-length fashion editorial shot of an elegant woman walking gracefully through a grand neoclassical limestone museum courtyard. She wears a flowing champagne mulberry silk trench coat over ivory silk trousers, carrying a structured black leather handbag. Natural daylight softly accentuates the liquid drape of the luxury satin fabric." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSFC8-35g7djjW1NTfHtCZAXhGxQ8GRRaDWwdJefUpZYEO8crA6RSczL9nnRhh4gmqdj-9g4zTj1Z7qtlXHeSmojN9FkEr_Q00lpZ36oOAE3gtjytrwIOXhD_4aVf42m0AN0BUcmJLdkukdeFt5uSxUm1vAmtnQJb-DsurQeuoJDOpuaCo0_AMtY88KleN88PrQt_pG23L3yzrQO8Vrw_5gfykZqr2iRlMcjL9pux0">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+<div class="absolute bottom-6 left-6 right-6 text-on-primary">
+<span class="font-label-caps-sm text-label-caps-sm tracking-[0.26em] text-secondary-fixed uppercase block mb-1">FEMININE SILHOUETTE</span>
+<h3 class="font-headline-sm text-headline-md text-on-primary mb-2">Women's Archival Collection</h3>
+<p class="font-body-sm text-body-sm text-surface-bright/90 mb-4 max-w-sm">Fluid Silk &amp; Architectural Silhouettes evoking Parisian understated opulence and effortless movement.</p>
+<a class="inline-flex items-center gap-2 font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase text-on-primary border-b border-secondary pb-1 group-hover:text-secondary-fixed transition-colors" href="#new-arrivals">
+              EXPLORE WOMEN
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- 3 Curated Micro-Cards Horizontal Strip -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Curated Card 1 -->
+<div class="border border-outline-variant/40 bg-surface p-6 flex items-center justify-between group hover:border-primary transition-all duration-300">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] block mb-1">WARDROBE EDIT</span>
+<h4 class="font-headline-sm text-[18px] text-primary">Premium Casual Wear</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cashmere knits &amp; tailored chinos</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary group-hover:translate-x-1 transition-all">east</span>
+</div>
+<!-- Curated Card 2 -->
+<div class="border border-outline-variant/40 bg-surface p-6 flex items-center justify-between group hover:border-primary transition-all duration-300">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] block mb-1">EVENING CEREMONIAL</span>
+<h4 class="font-headline-sm text-[18px] text-primary">Formal Wear &amp; Black Tie</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Grosgrain peak lapels &amp; tuxedo suites</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary group-hover:translate-x-1 transition-all">east</span>
+</div>
+<!-- Curated Card 3 -->
+<div class="border border-outline-variant/40 bg-surface p-6 flex items-center justify-between group hover:border-primary transition-all duration-300">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] block mb-1">SIGNATURE FIBERS</span>
+<h4 class="font-headline-sm text-[18px] text-primary">Luxury Essentials</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Pure Cashmere &amp; Sea Island Cotton</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary group-hover:translate-x-1 transition-all">east</span>
+</div>
+</div>
+</section>
+<!-- NEW ARRIVALS: CURATED PRODUCT SHOWCASE -->
+<section class="w-full py-space-2xl px-margin-tablet lg:px-margin-desktop bg-surface max-w-[1920px] mx-auto border-b border-outline-variant/30" id="new-arrivals">
+<!-- Section Header & Filter Tabs -->
+<div class="flex flex-col md:flex-row md:items-end justify-between border-b border-outline-variant/30 pb-6 mb-10">
+<div>
+<p class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.26em] uppercase mb-1">ARCHIVAL SELECTION</p>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-primary">New Arrivals &amp; Masterworks</h2>
+</div>
+<!-- Filter Tabs adhering to Chips design rules -->
+<div class="flex flex-wrap gap-2 mt-6 md:mt-0" role="tablist">
+<button class="px-4 py-2 border border-primary bg-surface-container-low text-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase transition-colors">
+          All
+        </button>
+<button class="px-4 py-2 border border-outline-variant/40 bg-surface text-on-surface-variant hover:text-primary hover:border-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase transition-colors">
+          Outerwear
+        </button>
+<button class="px-4 py-2 border border-outline-variant/40 bg-surface text-on-surface-variant hover:text-primary hover:border-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase transition-colors">
+          Knitwear
+        </button>
+<button class="px-4 py-2 border border-outline-variant/40 bg-surface text-on-surface-variant hover:text-primary hover:border-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase transition-colors">
+          Tailoring
+        </button>
+<button class="px-4 py-2 border border-outline-variant/40 bg-surface text-on-surface-variant hover:text-primary hover:border-primary font-label-caps-sm text-label-caps-sm tracking-[0.22em] uppercase transition-colors">
+          Accessories
+        </button>
+</div>
+</div>
+<!-- Product Grid: 4 Broadsheet High-End Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Product 1 -->
+<div id="archival-coat-detail" class="group flex flex-col justify-between border border-outline-variant/30 p-4 bg-surface hover:border-primary transition-all duration-300"><div class="relative aspect-[4/5] w-full bg-surface-container-low overflow-hidden mb-4"><img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Studio fashion shot of an ultra-luxurious double-breasted coat tailored in midnight charcoal brushed cashmere. The coat is meticulously showcased against a light stone-colored neutral backdrop with sharp lapel detail and buffalo horn buttons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpzoISroTK0-5vlT8PuhfrFkR3CgwKBe9zO6Tm4CJRa7EN0_3vTYo8iqt82Pm23PrvCFOI-orvw2OxokJBoMKI8TmxHO9s8teylnD5ExaBd41AQHiQ6hRSA_JAHVtMba09xQJRnmbRSVwOSHzX7WycKwjjFGEUTedqipcY-cScQqKVl1T6QvHE_DmIi7xReKrAbYfDjg4TTugrutVUrNE3fH_u9cU8H28bWOc099T8"><div class="absolute top-3 left-3 bg-primary text-on-primary font-label-caps-sm text-label-caps-sm px-2 py-1 tracking-[0.2em] uppercase">ARCHIVAL</div><button aria-label="Add to Wishlist" class="absolute top-3 right-3 text-primary hover:text-secondary p-1 transition-colors"><span class="material-symbols-outlined text-[20px]">favorite</span></button><div class="absolute inset-x-0 bottom-0 bg-surface/95 backdrop-blur-sm p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300 border-t border-outline-variant/40 flex flex-col gap-2"><a class="w-full text-center bg-primary text-on-primary py-2 font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase hover:bg-secondary transition-colors inline-block" href="#archival-coat-detail" title="View Archival Cashmere Coat Specimen Details">VIEW SPECIMEN</a><button class="w-full border border-primary text-primary py-1.5 font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase hover:bg-surface-container transition-colors">ADD TO BAG</button></div></div><div><span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] uppercase block mb-1">OUTERWEAR / MENS</span><a href="#archival-coat-detail" class="hover:underline"><h3 class="font-title-editorial text-title-editorial text-primary mb-1">Archival Double-Breasted Cashmere Coat</h3></a><p class="font-body-sm text-body-sm text-on-surface-variant mb-2">Charcoal &amp; Obsidian • Hand-Canvassed</p><div class="flex items-center justify-between pt-2 border-t border-outline-variant/30"><span class="font-body-md text-body-md font-medium text-primary">$2,850 USD</span><a href="#archival-coat-detail" class="font-label-caps-sm text-label-caps-sm text-secondary hover:text-primary tracking-[0.18em] uppercase flex items-center gap-1">EXPLORE COAT<span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></div></div></div>
+<!-- Product 2 -->
+<div class="group flex flex-col justify-between border border-outline-variant/30 p-4 bg-surface hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] w-full bg-surface-container-low overflow-hidden mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Editorial lookbook presentation of a women's lustrous champagne-gold mulberry silk trench coat with matching belt cinched at the waist, captured in bright high-key atelier studio lighting on an ivory pedestal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv-yOH_T_-udrglaFRuvzSbHNq1hxiLD2JKSKKHEBDgESCc0c-N8_138pNZ5-hf0ki3xRwm4cdscO3NLzP-ujK72bxAYYwM8nLR9AsqBxTvuVKwze-tniUTC2huvvi_yWBpSZwIu_uXNNS5aNolpna7wIkzbUQSkDO5OkB0xP1BNkPtzub_UkqheN53JI4RVvBNAdnGi3WY3_hnLGV3zUfDmx59tWgRa749hPfzYO1">
+<div class="absolute top-3 left-3 bg-secondary text-on-secondary font-label-caps-sm text-label-caps-sm px-2 py-1 tracking-[0.2em] uppercase">
+            ICONIC
+          </div>
+<button aria-label="Add to Wishlist" class="absolute top-3 right-3 text-primary hover:text-secondary p-1 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<!-- Quick View & Size Drawer Overlay -->
+<div class="absolute inset-x-0 bottom-0 bg-surface/95 backdrop-blur-sm p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300 border-t border-outline-variant/40 flex flex-col gap-2">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.2em]">AVAILABLE SIZES:</span>
+<div class="flex gap-1.5 justify-center">
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 38</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 40</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 42</span>
+</div>
+<button class="w-full mt-1 bg-primary text-on-primary py-2 font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase hover:bg-secondary transition-colors">
+              ADD TO BAG
+            </button>
+</div>
+</div>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] uppercase block mb-1">COUTURE / WOMENS</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-1">Champagne Mulberry Silk Trench</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">Champagne Gold • 100% Como Silk</p>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/30">
+<span class="font-body-md text-body-md font-medium text-primary">$3,200 USD</span>
+<span class="font-label-caps-sm text-label-caps-sm text-outline tracking-[0.18em]">RUNWAY PIECE</span>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group flex flex-col justify-between border border-outline-variant/30 p-4 bg-surface hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] w-full bg-surface-container-low overflow-hidden mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Editorial catalog display of a sharp, fitted midnight-navy two-piece suit crafted from Super 160s Merino wool. The tailored jacket features subtle hand-stitched pick detailing along the lapel and polished horn buttons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD95RWPNyj0a5FyHNkzZGs10g8UZCtBGjAXeeB1cbdXlSuvD-G6YdUsJZnUf_PBxGP5IYT0mpJ4saiNd1UAuX8tlSCEPMMZ3VCTEwp2NDRZZCXHZn3gMTZYqY15Sb_M0nvwSeeny8vcFhuJaESEIUdNHG46ARuuHpv5TnUOVMivyf16-XLdelNZAIVHIow4A0mL18PhyfQt5PNe0hO-7Xd7Nn3wzfbo0ywgJCUsNykw">
+<button aria-label="Add to Wishlist" class="absolute top-3 right-3 text-primary hover:text-secondary p-1 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<!-- Quick View & Size Drawer Overlay -->
+<div class="absolute inset-x-0 bottom-0 bg-surface/95 backdrop-blur-sm p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300 border-t border-outline-variant/40 flex flex-col gap-2">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.2em]">AVAILABLE SIZES:</span>
+<div class="flex gap-1.5 justify-center">
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 46</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 48</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 50</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 52</span>
+</div>
+<button class="w-full mt-1 bg-primary text-on-primary py-2 font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase hover:bg-secondary transition-colors">
+              ADD TO BAG
+            </button>
+</div>
+</div>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] uppercase block mb-1">SUITING / BESPOKE</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-1">Super 160s Merino Wool Sartorial Suit</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">Midnight Navy • Biella Weave</p>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/30">
+<span class="font-body-md text-body-md font-medium text-primary">$2,400 USD</span>
+<span class="font-label-caps-sm text-label-caps-sm text-outline tracking-[0.18em]">CORE EDITION</span>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group flex flex-col justify-between border border-outline-variant/30 p-4 bg-surface hover:border-primary transition-all duration-300">
+<div class="relative aspect-[4/5] w-full bg-surface-container-low overflow-hidden mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Lookbook photograph of a men's classic camel tan brushed wool overcoat with tailored architectural shoulders and belted back detail. Photographed in an elegant gallery setting with clean lines and soft ambient daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7xNqN9E4bsjQRwHEPt3xM1qXaw9BsOVgagOkpkj31ZbEwxK6gtMAEUQMUrLylOr7PvjdCwK3hdlbdocUhqKgM6UxQ3VcqJxvkKAdHn2iwhQkZHynu9ZRbObORLd9jiFeN2rHW0qVMSP4S4asZxKRTdcs2IwHh6wqSCYTa7RBw_gUcnV1iQhWbDWeey9w_JnrzcG2E4UpHZqPzhX5LaYY6Trjzi6gEsbza4qP0E3dP">
+<button aria-label="Add to Wishlist" class="absolute top-3 right-3 text-primary hover:text-secondary p-1 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<!-- Quick View & Size Drawer Overlay -->
+<div class="absolute inset-x-0 bottom-0 bg-surface/95 backdrop-blur-sm p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300 border-t border-outline-variant/40 flex flex-col gap-2">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.2em]">AVAILABLE SIZES:</span>
+<div class="flex gap-1.5 justify-center">
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 48</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 50</span>
+<span class="border border-outline-variant px-2 py-0.5 font-label-caps-sm text-label-caps-sm text-primary">IT 52</span>
+</div>
+<button class="w-full mt-1 bg-primary text-on-primary py-2 font-label-caps-md text-label-caps-md tracking-[0.2em] uppercase hover:bg-secondary transition-colors">
+              ADD TO BAG
+            </button>
+</div>
+</div>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.22em] uppercase block mb-1">COAT / SIGNATURE</span>
+<h3 class="font-title-editorial text-title-editorial text-primary mb-1">Vicomte Italian Brushed Wool Overcoat</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">Camel Tan • Florentine Brushed Fleece</p>
+<div class="flex items-center justify-between pt-2 border-t border-outline-variant/30">
+<span class="font-body-md text-body-md font-medium text-primary">$2,150 USD</span>
+<span class="font-label-caps-sm text-label-caps-sm text-outline tracking-[0.18em]">ARCHIVAL ARCHIVE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Centered Editorial Navigation Link -->
+<div class="mt-12 text-center">
+<a class="inline-flex items-center gap-3 font-label-caps-md text-label-caps-md tracking-[0.26em] uppercase text-primary border-b-2 border-primary pb-2 hover:text-secondary hover:border-secondary transition-all" href="#collections">
+        VIEW ALL 36 ARCHIVAL ARRIVALS
+        <span class="material-symbols-outlined text-[16px]">east</span>
+</a>
+</div>
+</section>
+<!-- BRAND STORY & CRAFTSMANSHIP SPLIT SECTION -->
+<section class="w-full py-space-2xl px-margin-tablet lg:px-margin-desktop bg-surface-container-low max-w-[1920px] mx-auto border-b border-outline-variant/30" id="craft">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left Editorial Imagery with Monogram Plaque -->
+<div class="lg:col-span-6 relative">
+<div class="border border-outline-variant/40 p-3 bg-surface">
+<div class="aspect-[4/3] bg-surface-container overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Close up architectural macro shot of hands of a master tailor carefully hand-stitching the fine horn buttonhole and horsehair canvas of an obsidian wool overcoat inside an atmospheric, heritage Italian atelier workshop filled with wooden cutting tables, antique shears, and rolls of vicuña cloth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlheI1uaLgomULclL6EhrHj9RMDLhk9PYURfAi3LABlzu-EPU9YPKfgPHYJOIdw1qvXpj5yykNzN4oglFPxPg602UaC4LL_vCGkP1JfdMGUWUm4UbWOVdQM8inIeGLqN-37Dfpy5DZBVh6_ajG14ATBdKSVylpZfIIYuCIYJzGY6EZFYU9pb92HcBp00AO3XsKaDZq_S1HWwPCBWzWnfq15h3w0TgCV4jL_rf1t8dG">
+<!-- Bespoke House Monogram Plaque -->
+<div class="absolute bottom-4 left-4 border border-secondary/50 bg-surface/90 backdrop-blur-md px-4 py-3 flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.24em] block">ATELIER CERTIFIED</span>
+<span class="font-label-caps-sm text-[8px] text-primary tracking-[0.18em]">BIELLA &amp; COMO PROVENANCE GUARANTEE</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Editorial Narrative & Metrics -->
+<div class="lg:col-span-6 lg:pl-6 mt-8 lg:mt-0">
+<div class="flex items-center gap-2 mb-3">
+<span class="w-6 h-[1px] bg-secondary"></span>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.24em] uppercase">METICULOUS PROVENANCE</span>
+</div>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-primary leading-tight mb-6">
+          Beyond Fashion.<br>A Statement of Excellence.
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 font-normal leading-relaxed">
+          At BINASH IMPEX, every garment represents a dialogue between master sartorialists and the world’s most venerable textile mills. From natural horn buttons sourced in the British Isles to pure canvas underlinings hand-stitched by third-generation tailors, our creations are engineered to withstand the test of time.
+        </p>
+<!-- Broadsheet Technical Specifications Table -->
+<div class="border-t border-b border-outline-variant/40 divide-y divide-outline-variant/30 my-8">
+<div class="py-3 flex justify-between items-center">
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase">CANVASSING METHOD</span>
+<span class="font-body-sm text-body-sm font-medium text-primary">Full Floating Horsehair Canvas</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase">MILL AFFILIATIONS</span>
+<span class="font-body-sm text-body-sm font-medium text-primary">Piedmont, Biella &amp; Lake Como</span>
+</div>
+<div class="py-3 flex justify-between items-center">
+<span class="font-label-caps-sm text-label-caps-sm text-on-surface-variant uppercase">BUTTONRY</span>
+<span class="font-body-sm text-body-sm font-medium text-primary">Engraved Natural Water Buffalo Horn</span>
+</div>
+</div>
+<!-- 3 Highlight Metrics -->
+<div class="grid grid-cols-3 gap-4 pt-2">
+<div class="border-l border-secondary pl-3">
+<span class="font-display-hero text-[32px] leading-tight text-primary font-normal">100%</span>
+<p class="font-label-caps-sm text-[8px] text-secondary tracking-[0.2em] uppercase mt-1">NOBLE NATURAL FIBERS</p>
+</div>
+<div class="border-l border-secondary pl-3">
+<span class="font-display-hero text-[32px] leading-tight text-primary font-normal">48h</span>
+<p class="font-label-caps-sm text-[8px] text-secondary tracking-[0.2em] uppercase mt-1">HAND CRAFTSMANSHIP</p>
+</div>
+<div class="border-l border-secondary pl-3">
+<span class="font-display-hero text-[32px] leading-tight text-primary font-normal">N° ED.</span>
+<p class="font-label-caps-sm text-[8px] text-secondary tracking-[0.2em] uppercase mt-1">NUMBERED ARCHIVES</p>
+</div>
+</div><div class="mt-8 pt-6 border-t border-outline-variant/30 flex items-center justify-between"><a class="inline-flex items-center gap-3 bg-primary text-on-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase px-6 py-3.5 hover:bg-secondary transition-colors duration-200" href="#heritage" title="Explore Atelier Craftsmanship &amp; Heritage Story">EXPLORE ATELIER CRAFT &amp; HERITAGE STORY<span class="material-symbols-outlined text-[16px]">north_east</span></a></div>
+</div>
+</div>
+</section>
+<!-- LUXURY CAMPAIGN BANNER -->
+<section class="w-full bg-primary-container text-on-primary py-space-xl px-margin-tablet lg:px-margin-desktop text-center relative overflow-hidden">
+<div class="max-w-4xl mx-auto relative z-10">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary-fixed tracking-[0.28em] uppercase block mb-4">
+        THE CINEMATIC MANIFESTO
+      </span>
+<h2 class="font-display-hero text-headline-lg-mobile md:text-[54px] md:leading-[60px] tracking-tight mb-6">
+        Made to Be Remembered.
+      </h2>
+<p class="font-body-lg text-body-lg text-surface-variant font-light max-w-xl mx-auto mb-8">
+        Immerse yourself in our seasonal film captured among the stone pavilions of European antiquity.
+      </p>
+<a class="inline-flex items-center gap-3 font-label-caps-md text-label-caps-md tracking-[0.24em] uppercase text-secondary-fixed border border-secondary-fixed/50 px-8 py-3.5 hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+        EXPLORE THE CAMPAIGN FILM
+      </a>
+</div>
+</section>
+<!-- CURATED CLIENT TESTIMONIALS (DISCREET & SARTORIAL) -->
+<section class="w-full py-space-2xl px-margin-tablet lg:px-margin-desktop bg-surface max-w-[1920px] mx-auto border-b border-outline-variant/30">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.26em] uppercase block mb-2">DISCREET PATRONAGE</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-primary">Voices of Discerning Clientele</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop">
+<!-- Testimonial 1 -->
+<div class="border border-outline-variant/30 p-8 bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+</div>
+<p class="font-title-editorial text-title-editorial italic text-primary mb-6 leading-relaxed">
+            "Sartorial perfection reminiscent of traditional Savile Row, delivered with contemporary modern flair and impeccable fabric weight."
+          </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30">
+<p class="font-label-caps-md text-label-caps-md text-primary tracking-[0.2em] uppercase">PRIVATE CLIENT</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Geneva, Switzerland</span>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="border border-outline-variant/30 p-8 bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+</div>
+<p class="font-title-editorial text-title-editorial italic text-primary mb-6 leading-relaxed">
+            "The drape and hand-feel of the Como silk trenches exceed European couture benchmarks. A transcendent presence in our boutique."
+          </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30">
+<p class="font-label-caps-md text-label-caps-md text-primary tracking-[0.2em] uppercase">FASHION DIRECTOR</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Milan, Italy</span>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="border border-outline-variant/30 p-8 bg-surface-container-low flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+<span class="material-symbols-outlined text-[16px]">grade</span>
+</div>
+<p class="font-title-editorial text-title-editorial italic text-primary mb-6 leading-relaxed">
+            "The bespoke atelier appointment in London felt deeply personal. The finished overcoat is easily the centerpiece of my collection."
+          </p>
+</div>
+<div class="pt-4 border-t border-outline-variant/30">
+<p class="font-label-caps-md text-label-caps-md text-primary tracking-[0.2em] uppercase">MANAGING PARTNER</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mayfair, London</span>
+</div>
+</div>
+</div>
+</section>
+<!-- NEWSLETTER / PRIVATE CONCIERGE INVITATION -->
+<section class="w-full py-space-2xl px-margin-tablet lg:px-margin-desktop bg-surface max-w-[1920px] mx-auto" id="concierge">
+<div class="max-w-3xl mx-auto border border-outline-variant/40 bg-surface-container-low p-8 md:p-14 text-center">
+<span class="font-label-caps-sm text-label-caps-sm text-secondary tracking-[0.28em] uppercase block mb-2">
+        CORRESPONDENCE BY INVITATION
+      </span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-primary mb-4">
+        Join the World of BINASH IMPEX
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 font-normal max-w-lg mx-auto">
+        Receive private invitations to seasonal salon previews, bespoke salon appointments, and numbered limited-edition drops.
+      </p>
+<form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="event.preventDefault(); alert('Thank you. You have been added to the private salon ledger.');">
+<input class="flex-1 bg-surface border border-outline-variant/60 focus:border-primary text-primary font-label-caps-sm text-label-caps-sm tracking-[0.18em] px-4 py-3.5 focus:ring-0" placeholder="ENTER YOUR PRIVATE EMAIL ADDRESS" required="" type="email">
+<button class="bg-primary text-on-primary font-label-caps-md text-label-caps-md tracking-[0.22em] uppercase px-8 py-3.5 hover:bg-secondary transition-colors duration-200" type="submit">
+          SUBSCRIBE
+        </button>
+</form>
+<p class="font-body-sm text-[11px] text-outline mt-4">
+        Strict privacy protocols applied. Your information is never disclosed to third parties.
+      </p>
+</div>
+</section>
+<!-- SHARED COMPONENT: Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/40 w-full">
+<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
+<!-- Brand & Maison Note Column -->
+<div class="md:col-span-4 pr-0 md:pr-8">
+<img alt="BINASH IMPEX Luxury Logo" class="h-8 w-auto object-contain mb-6" src="https://lh3.googleusercontent.com/aida/ALJJyrBiLj-8tHRPMMsPCvHJ4faWGk7x3uD0LksnEm_VYioCnGxRdqKAMsZ4gSj-rPC0-c7g6MuvlFBCTVfmsJfrUw3Tpj0LaGzUEyDmC0u04lerXN0pRW0i3k1hf7xcuGh-vNMzKGTHUu0j09L6-1JMKs64QPGxspul3ZXstPAjjYa6lTMLxyg0Nkbdv_uNN5JSJ_kEy_rLLxSkoEM7knaQn5Rdi0u0QfejvB_Di4VMPoASjw">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-6 font-normal">
+          An international haute couture and sartorial house devoted to pure natural fibers, unyielding architectural cuts, and numbered limited productions for private clients worldwide.
+        </p>
+<div class="flex items-center space-x-4 text-on-surface-variant">
+<a aria-label="Instagram" class="p-2 border border-outline-variant/40 hover:border-primary hover:text-primary transition-colors" href="#">
+<span class="font-label-caps-sm text-label-caps-sm tracking-widest">IG</span>
+</a>
+<a aria-label="LinkedIn" class="p-2 border border-outline-variant/40 hover:border-primary hover:text-primary transition-colors" href="#">
+<span class="font-label-caps-sm text-label-caps-sm tracking-widest">LI</span>
+</a>
+<a aria-label="Archival Journal" class="p-2 border border-outline-variant/40 hover:border-primary hover:text-primary transition-colors" href="#">
+<span class="font-label-caps-sm text-label-caps-sm tracking-widest">AJ</span>
+</a>
+</div>
+</div>
+<!-- Links Column 1: Client Services -->
+<div class="md:col-span-2 md:col-start-6">
+<h4 class="font-headline-sm text-[16px] text-primary mb-4">Client Services</h4>
+<ul class="space-y-3 font-body-sm text-body-sm">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Private Concierge</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#craft" title="Atelier Craftsmanship &amp; Heritage Story">Sartorial Atelier &amp; Craft</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Client Services</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Care &amp; Provenance</a></li><li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#archival-coat-detail" title="View Archival Double-Breasted Cashmere Coat">Archival Cashmere Coat Specimen</a></li>
+</ul>
+</div>
+<!-- Links Column 2: The Maison -->
+<div class="md:col-span-2">
+<h4 class="font-headline-sm text-[16px] text-primary mb-4">The Maison</h4>
+<ul class="space-y-3 font-body-sm text-body-sm">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Maison Heritage</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Sartorial Atelier</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Global Flagships</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Archival Preservation</a></li>
+</ul>
+</div>
+<!-- Links Column 3: Legal & Disclosures -->
+<div class="md:col-span-3">
+<h4 class="font-headline-sm text-[16px] text-primary mb-4">Legal &amp; Disclosures</h4>
+<ul class="space-y-3 font-body-sm text-body-sm">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy &amp; Disclosures</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Legal Terms</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Provenance Ledger</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Authenticity Certification</a></li>
+</ul>
+</div>
+</div>
+<!-- Archival Preservation Applied Footnote -->
+<div class="border-t border-outline-variant/30 py-6 px-margin-tablet lg:px-margin-desktop max-w-[1920px] mx-auto flex flex-col md:flex-row items-center justify-between font-label-caps-sm text-label-caps-sm text-on-surface-variant">
+<p class="tracking-[0.2em]">© 2025 BINASH IMPEX HAUTE COUTURE. ALL RIGHTS RESERVED. ARCHIVAL PRESERVATION APPLIED.</p>
+<div class="flex items-center space-x-6 mt-4 md:mt-0 tracking-[0.2em]">
+<span class="">LONDON</span>
+<span class="">•</span>
+<span class="">MILAN</span>
+<span class="">•</span>
+<span class="">PARIS</span>
+<span class="">•</span>
+<span class="">NEW YORK</span>
+</div>
+</div>
+</footer>
+
+
+</body></html>
