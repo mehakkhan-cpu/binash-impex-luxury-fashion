@@ -248,9 +248,7 @@
 </div>
 <!-- Live Feedback Alert Container -->
 <div aria-live="polite" class="hidden mb-6 p-5 border transition-all duration-300" id="formStatusAlert"></div>
-<form action="https://api.web3forms.com/submit" class="space-y-space-lg" id="contactForm" method="POST" novalidate="">
-<!-- Web3Forms Hidden Required Key & Metadata Config -->
-<input id="access_key" name="access_key" type="hidden" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE"/>
+<form action="/api/contact" class="space-y-space-lg" id="contactForm" method="POST" novalidate="">
 <input name="from_name" type="hidden" value="BINASH IMPEX Client Concierge"/>
 <input name="subject" type="hidden" value="New Maison Correspondence Received"/>
 <input class="hidden" name="botcheck" style="display: none;" type="checkbox"/>
@@ -766,13 +764,8 @@
       formData.set('phone', `${code} ${rawPhone}`.trim());
 
       const object = Object.fromEntries(formData.entries());
-      const currentKey = (object.access_key || '').trim();
 
       try {
-        if (!currentKey || currentKey === 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
-          throw new Error('Secure contact submission is not configured yet. Please contact the concierge directly.');
-        }
-
         const response = await fetch(contactForm.action, {
           method: 'POST',
           headers: {
@@ -796,7 +789,10 @@
           throw new Error(errorMessage);
         }
       } catch (err) {
-        showStatusError(err.message || 'Unable to transmit your correspondence. Please verify your connection or contact our VIP Concierge directly.');
+        const errorMessage = err instanceof Error
+          ? err.message
+          : 'Unable to transmit your correspondence. Please verify your connection or contact our VIP Concierge directly.';
+        showStatusError(errorMessage);
       } finally {
         setSubmittingState(false);
       }

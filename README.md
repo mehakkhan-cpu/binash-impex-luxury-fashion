@@ -42,11 +42,16 @@ an internet connection.
 
 ## Web3Forms contact form
 
-The contact form targets Web3Forms, but an active key must not be stored in this
-repository or delivered to the browser. The key has been removed from the
-published source. GitHub Pages is static, so submissions remain unavailable
-until a server-side endpoint is configured to forward the form request using a
-key stored in the endpoint's environment variables.
+The contact form sends submissions to the Vercel serverless endpoint at
+`/api/contact`, which forwards them to Web3Forms. Set the Vercel environment
+variable `WEB3FORMS_ACCESS_KEY` to the access key from Web3Forms, then redeploy.
+This project is plain HTML and does not use Vite or Next.js, so no frontend
+environment-variable prefix is applicable. The key stays on the server and is
+not exposed in the page source.
+
+The local Python preview server serves static files only; the contact endpoint
+is available when deployed on Vercel (or when running Vercel's local development
+server).
 
 ## Deployment
 
