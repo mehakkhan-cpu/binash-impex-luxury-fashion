@@ -42,16 +42,12 @@ an internet connection.
 
 ## Web3Forms contact form
 
-The contact form sends submissions to the Vercel serverless endpoint at
-`/api/contact`, which forwards them to Web3Forms. Set the Vercel environment
-variable `WEB3FORMS_ACCESS_KEY` to the access key from Web3Forms, then redeploy.
-This project is plain HTML and does not use Vite or Next.js, so no frontend
-environment-variable prefix is applicable. The key stays on the server and is
-not exposed in the page source.
-
-The local Python preview server serves static files only; the contact endpoint
-is available when deployed on Vercel (or when running Vercel's local development
-server).
+The contact form posts directly from the browser to Web3Forms. Replace
+`YOUR_WEB3FORMS_ACCESS_KEY_HERE` in `contact.html` with the access key from
+Web3Forms. This key is public in a static HTML form and will be visible in the
+page source and browser requests; no Vercel environment variable or serverless
+function is required. Configure Web3Forms domain restrictions and spam
+protection for the deployed site.
 
 ## Deployment
 

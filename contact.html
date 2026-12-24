@@ -251,7 +251,8 @@
 </div>
 <!-- Live Feedback Alert Container -->
 <div aria-live="polite" class="hidden mb-6 p-5 border transition-all duration-300" id="formStatusAlert"></div>
-<form action="/api/contact" class="space-y-space-lg" id="contactForm" method="POST" novalidate="">
+<form action="https://api.web3forms.com/submit" class="space-y-space-lg" id="contactForm" method="POST" novalidate="">
+<input id="access_key" name="access_key" type="hidden" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE"/>
 <input name="from_name" type="hidden" value="BINASH IMPEX Client Concierge"/>
 <input name="subject" type="hidden" value="New Maison Correspondence Received"/>
 <input class="hidden" name="botcheck" style="display: none;" type="checkbox"/>
@@ -769,6 +770,11 @@
       const object = Object.fromEntries(formData.entries());
 
       try {
+        const currentKey = (object.access_key || '').trim();
+        if (!currentKey || currentKey === 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
+          throw new Error('Add your Web3Forms access key in contact.html before submitting.');
+        }
+
         const response = await fetch(contactForm.action, {
           method: 'POST',
           headers: {
