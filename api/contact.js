@@ -21,21 +21,29 @@ module.exports = async function handler(req, res) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Accept': 'application/json'
+        'Accept': 'application/json',
+        'User-Agent': 'BINASH-IMPEX-Contact-Form/1.0'
       },
       body: JSON.stringify({ ...req.body, access_key: accessKey })
     });
     const responseBody = await response.text();
+    let result;
 
     try {
-      return res.status(response.status).json(JSON.parse(responseBody));
+      result = JSON.parse(responseBody);
     } catch (error) {
-      console.error('Web3Forms returned an invalid JSON response:', error);
+      console.error('Web3Forms returned an invalid JSON response:', {
+        status: response.status,
+        responseText: responseBody,
+        error
+      });
       return res.status(502).json({
         success: false,
         message: 'The contact service returned an invalid response. Please try again later.'
       });
     }
+
+    return res.status(response.status).json(result);
   } catch (error) {
     console.error('Web3Forms request failed:', error);
     return res.status(502).json({

@@ -44,6 +44,11 @@ test('forwards contact data to Web3Forms with the server-side access key', async
     assert.equal(response.statusCode, 200);
     assert.deepEqual(response.body, { success: true });
     assert.equal(request.url, 'https://api.web3forms.com/submit');
+    assert.deepEqual(request.options.headers, {
+      'Content-Type': 'application/json',
+      'Accept': 'application/json',
+      'User-Agent': 'BINASH-IMPEX-Contact-Form/1.0'
+    });
     assert.deepEqual(JSON.parse(request.options.body), {
       name: 'A Client',
       access_key: 'configured-key'
@@ -52,6 +57,33 @@ test('forwards contact data to Web3Forms with the server-side access key', async
     if (previousKey === undefined) delete process.env.WEB3FORMS_ACCESS_KEY;
     else process.env.WEB3FORMS_ACCESS_KEY = previousKey;
     global.fetch = previousFetch;
+  }
+});
+
+test('logs the upstream status and response text when Web3Forms returns invalid JSON', async () => {
+  const previousKey = process.env.WEB3FORMS_ACCESS_KEY;
+  const previousFetch = global.fetch;
+  const previousConsoleError = console.error;
+  const logged = [];
+  process.env.WEB3FORMS_ACCESS_KEY = 'configured-key';
+  global.fetch = async () => ({
+    status: 503,
+    text: async () => '<html>upstream unavailable</html>'
+  });
+  console.error = (...args) => logged.push(args);
+
+  try {
+    const response = createResponse();
+    await handler({ method: 'POST', body: { name: 'A Client' } }, response);
+
+    assert.equal(response.statusCode, 502);
+    assert.equal(logged[0][1].status, 503);
+    assert.equal(logged[0][1].responseText, '<html>upstream unavailable</html>');
+  } finally {
+    if (previousKey === undefined) delete process.env.WEB3FORMS_ACCESS_KEY;
+    else process.env.WEB3FORMS_ACCESS_KEY = previousKey;
+    global.fetch = previousFetch;
+    console.error = previousConsoleError;
   }
 });
 
