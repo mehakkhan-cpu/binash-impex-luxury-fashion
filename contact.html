@@ -146,7 +146,7 @@
 </head>
 <body class="bg-background text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
 <!-- Top Global Editorial Bar -->
-<aside class="w-full bg-surface-container-low border-b border-outline-variant/30 text-on-surface-variant py-1.5 px-margin-tablet lg:px-margin-desktop text-center">
+<aside class="w-full bg-surface-container-low border-b border-outline-variant/30 text-on-surface-variant py-1.5 px-4 sm:px-6 lg:px-margin-desktop text-center">
 <div class="max-w-[1920px] mx-auto flex items-center justify-between font-label-caps-sm text-label-caps-sm uppercase tracking-[0.24em]">
 <span class="hidden md:inline-flex items-center gap-2">
 <span class="w-1.5 h-1.5 bg-secondary inline-block"></span>
@@ -158,7 +158,7 @@
 </aside>
 <!-- Header / Navigation Bar -->
 <header class="w-full bg-surface/95 backdrop-blur-sm sticky top-0 z-50 border-b border-outline-variant/30">
-<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
+<div class="w-full px-4 sm:px-6 lg:px-margin-desktop py-3 md:py-space-md flex items-center justify-between mx-auto max-w-[1920px]">
 <!-- Brand Logo Anchor -->
 <a class="flex items-center gap-3 group focus:outline-none" href="index.html">
 <img alt="BINASH IMPEX luxury fashion house vector wordmark with refined serif typography and subtle haute couture subtext 'HAUTE COUTURE &amp; READY-TO-WEAR'" class="h-8 md:h-10 w-auto object-contain transition-opacity duration-300 group-hover:opacity-85" src="assets/images/logo.png"/>
@@ -179,9 +179,9 @@
         </a>
 </nav>
 <!-- Currency & Trailing VIP Actions -->
-<div class="flex items-center space-x-6 md:space-x-7">
+<div class="flex items-center gap-3 sm:gap-4 md:gap-6">
 <!-- Currency Indicator -->
-<div class="flex items-center space-x-1.5 text-on-surface-variant border-r border-outline-variant/50 pr-6">
+<div class="hidden sm:flex items-center space-x-1.5 text-on-surface-variant border-r border-outline-variant/50 pr-6">
 <span class="font-label-caps-md text-label-caps-md uppercase tracking-[0.18em] text-primary font-semibold">PKR</span>
 <span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
 </div>
@@ -190,7 +190,7 @@
 <span class="material-symbols-outlined text-[20px]" data-icon="search">search</span>
 </button>
 <!-- Wishlist with Counter -->
-<a aria-label="Wishlist" class="relative text-on-surface-variant hover:text-primary transition-colors" href="#">
+<a aria-label="Wishlist" class="hidden sm:inline-flex relative text-on-surface-variant hover:text-primary transition-colors" href="#">
 <span class="material-symbols-outlined text-[20px]" data-icon="favorite">favorite</span>
 <span class="absolute -top-1.5 -right-2 w-4 h-4 bg-primary text-on-primary text-[9px] font-medium flex items-center justify-center">2</span>
 </a>
@@ -200,13 +200,16 @@
 <span class="absolute -top-1.5 -right-2 w-4 h-4 bg-primary text-on-primary text-[9px] font-medium flex items-center justify-center">3</span>
 </a>
 <!-- Account -->
-<a aria-label="Account" class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<a aria-label="Account" class="hidden md:inline-flex text-on-surface-variant hover:text-primary transition-colors" href="#">
 <span class="material-symbols-outlined text-[20px]" data-icon="person">person</span>
 </a>
+<button aria-controls="mobile-nav-panel" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-[22px]" id="mobile-menu-icon">menu</span>
+</button>
 </div>
 </div>
 <!-- Mobile Navigation Drawer -->
-<div class="hidden lg:hidden border-t border-outline-variant/30 bg-surface px-6 py-5" id="mobile-nav-panel">
+<div class="hidden lg:hidden border-t border-outline-variant/30 bg-surface px-4 sm:px-6 py-5" id="mobile-nav-panel">
   <div class="flex flex-col space-y-4">
     <a class="text-on-surface-variant font-label-caps-md text-label-caps-md uppercase tracking-[0.22em]" href="index.html">Home</a>
     <a class="text-on-surface-variant font-label-caps-md text-label-caps-md uppercase tracking-[0.22em]" href="collections.html">Collections</a>
@@ -217,7 +220,7 @@
 </header>
 <!-- Hero Section -->
 <section class="w-full border-b border-outline-variant/30 bg-surface">
-<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl">
+<div class="max-w-[1920px] mx-auto px-4 sm:px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg md:py-space-xl lg:py-space-2xl">
 <div class="max-w-4xl">
 <div class="flex items-center space-x-3 mb-space-sm">
 <span class="w-8 h-[1px] bg-secondary"></span>
@@ -235,10 +238,10 @@
 </div>
 </section>
 <!-- Main Content: Two-Column Comprehensive Layout -->
-<main class="w-full max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl">
+<main class="w-full max-w-[1920px] mx-auto px-4 sm:px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg md:py-space-xl lg:py-space-2xl">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-gutter-desktop">
 <!-- LEFT COLUMN: Comprehensive Contact Form (Production Web3Forms Ready) -->
-<section class="lg:col-span-7 bg-surface-container-lowest p-6 md:p-10 lg:p-12 border border-outline-variant/40">
+<section class="lg:col-span-7 bg-surface-container-lowest p-4 sm:p-6 md:p-10 lg:p-12 border border-outline-variant/40">
 <div class="border-b border-outline-variant/30 pb-space-md mb-space-lg flex items-center justify-between">
 <div>
 <h2 class="font-headline-sm text-headline-sm text-primary">Atelier Correspondence</h2>
@@ -282,7 +285,7 @@
 </label>
 <span class="hidden font-body-sm text-[11px] text-error" id="error-phone">Contact number required.</span>
 </div>
-<div class="flex">
+<div class="flex min-w-0">
 <select aria-label="Country Calling Code" class="bg-surface-container border border-r-0 border-outline-variant/60 text-primary font-label-caps-sm text-label-caps-sm px-3 py-3.5 focus:border-primary cursor-pointer tracking-wider" id="countryCode" name="countryCode">
 <option selected="" value="+92">PK +92</option>
 <option value="+44">UK +44</option>
@@ -292,7 +295,7 @@
 <option value="+39">IT +39</option>
 <option value="+966">KSA +966</option>
 </select>
-<input autocomplete="tel" class="w-full bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md px-4 py-3.5 transition-colors placeholder:text-outline-variant" id="phone" name="phone" placeholder="300 1234567" required="" type="tel"/>
+<input autocomplete="tel" class="min-w-0 w-full bg-surface border border-outline-variant/60 focus:border-primary text-primary font-body-md text-body-md px-4 py-3.5 transition-colors placeholder:text-outline-variant" id="phone" name="phone" placeholder="300 1234567" required="" type="tel"/>
 </div>
 </div>
 </div>
@@ -377,7 +380,7 @@
 <!-- RIGHT COLUMN: Direct Concierge & Business Details -->
 <section class="lg:col-span-5 space-y-space-lg">
 <!-- VIP WhatsApp Direct Action Card -->
-<div class="bg-surface-container p-6 md:p-8 border border-outline-variant/40 relative overflow-hidden">
+<div class="bg-surface-container p-4 sm:p-6 md:p-8 border border-outline-variant/40 relative overflow-hidden">
 <div class="flex items-center justify-between mb-4">
 <span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.24em]">Priority Protocol</span>
 <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-surface text-primary border border-outline-variant/50 font-label-caps-sm text-[9px] uppercase tracking-wider">
@@ -389,7 +392,7 @@
 <p class="font-body-sm text-body-sm text-on-surface-variant mb-6">
             For urgent tailoring appointments, immediate lookbook curations, or real-time measurements review:
           </p>
-<a class="w-full inline-flex items-center justify-center space-x-3 bg-secondary text-on-secondary py-3.5 px-6 font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] transition-all duration-300 hover:bg-on-secondary-fixed-variant" href="https://wa.me/923000000000" rel="noopener noreferrer" target="_blank">
+<a class="w-full inline-flex items-center justify-center space-x-3 bg-secondary text-on-secondary py-3.5 px-3 sm:px-6 font-label-caps-md text-label-caps-md uppercase tracking-[0.22em] transition-all duration-300 hover:bg-on-secondary-fixed-variant" href="https://wa.me/923000000000" rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
 <span>Direct WhatsApp VIP Concierge</span>
 </a>
@@ -398,7 +401,7 @@
           </p>
 </div>
 <!-- Atelier & Showroom Locations -->
-<div class="bg-surface-container-lowest p-6 md:p-8 border border-outline-variant/40 space-y-6">
+<div class="bg-surface-container-lowest p-4 sm:p-6 md:p-8 border border-outline-variant/40 space-y-6">
 <div class="border-b border-outline-variant/30 pb-3 flex items-center justify-between">
 <h3 class="font-title-editorial text-title-editorial text-primary">Private Client Salons</h3>
 <span class="material-symbols-outlined text-outline text-[20px]">storefront</span>
@@ -406,7 +409,7 @@
 <div class="space-y-6 divide-y divide-outline-variant/20">
 <!-- Lahore Flagship -->
 <div class="pt-2">
-<div class="flex items-baseline justify-between mb-1">
+<div class="flex flex-wrap items-baseline justify-between gap-x-2 mb-1">
 <h4 class="font-headline-sm text-[18px] text-primary">Flagship Salon &amp; Main Atelier</h4>
 <span class="font-label-caps-sm text-[9px] text-secondary uppercase tracking-widest border border-secondary/30 px-1.5">Maison Central</span>
 </div>
@@ -416,7 +419,7 @@
 </div>
 <!-- Islamabad Diplomatic Lounge -->
 <div class="pt-4">
-<div class="flex items-baseline justify-between mb-1">
+<div class="flex flex-wrap items-baseline justify-between gap-x-2 mb-1">
 <h4 class="font-headline-sm text-[18px] text-primary">Diplomatic Lounge</h4>
 <span class="font-label-caps-sm text-[9px] text-outline uppercase tracking-widest">Salon</span>
 </div>
@@ -426,7 +429,7 @@
 </div>
 <!-- London International Office -->
 <div class="pt-4">
-<div class="flex items-baseline justify-between mb-1">
+<div class="flex flex-wrap items-baseline justify-between gap-x-2 mb-1">
 <h4 class="font-headline-sm text-[18px] text-primary">International Private Office</h4>
 <span class="font-label-caps-sm text-[9px] text-outline uppercase tracking-widest">UK Bureau</span>
 </div>
@@ -437,40 +440,40 @@
 </div>
 </div>
 <!-- Telephony, Dispatch & Operating Schedule -->
-<div class="bg-surface-container-low p-6 md:p-8 border border-outline-variant/40 space-y-5">
+<div class="bg-surface-container-low p-4 sm:p-6 md:p-8 border border-outline-variant/40 space-y-5">
 <h4 class="font-label-caps-sm text-label-caps-sm text-primary uppercase tracking-[0.24em] border-b border-outline-variant/30 pb-2">
             Direct Atelier Channels
           </h4>
 <div class="space-y-4 font-body-sm text-body-sm">
 <!-- Telephone Lines -->
-<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
 <span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Telephony:</span>
-<div class="text-right">
+<div class="text-left sm:text-right">
 <a class="block text-primary hover:underline" href="tel:+924235750000">+92 (42) 3575-XXXX</a>
 <a class="block text-on-surface-variant hover:underline mt-0.5" href="tel:+923008400000">+92 300 840-XXXX</a>
 </div>
 </div>
 <!-- Direct Email Addresses -->
-<div class="flex items-start justify-between border-t border-outline-variant/20 pt-3">
+<div class="flex flex-col gap-1 border-t border-outline-variant/20 pt-3 sm:flex-row sm:items-start sm:justify-between">
 <span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Client Care:</span>
-<a class="text-primary hover:underline" href="mailto:clientcare@binashimpex.com">clientcare@binashimpex.com</a>
+<a class="text-primary hover:underline break-all sm:break-normal" href="mailto:clientcare@binashimpex.com">clientcare@binashimpex.com</a>
 </div>
-<div class="flex items-start justify-between border-t border-outline-variant/20 pt-3">
+<div class="flex flex-col gap-1 border-t border-outline-variant/20 pt-3 sm:flex-row sm:items-start sm:justify-between">
 <span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Bespoke Guild:</span>
-<a class="text-primary hover:underline" href="mailto:bespoke@binashimpex.com">bespoke@binashimpex.com</a>
+<a class="text-primary hover:underline break-all sm:break-normal" href="mailto:bespoke@binashimpex.com">bespoke@binashimpex.com</a>
 </div>
 <!-- Operational Hours -->
-<div class="flex items-start justify-between border-t border-outline-variant/20 pt-3">
+<div class="flex flex-col gap-1 border-t border-outline-variant/20 pt-3 sm:flex-row sm:items-start sm:justify-between">
 <span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Hours (PKT):</span>
-<div class="text-right text-primary font-medium">
+<div class="text-left sm:text-right text-primary font-medium">
                 Monday – Saturday<br/>
 <span class="text-on-surface-variant font-normal">10:00 AM – 8:00 PM PKT</span>
 </div>
 </div>
 <!-- Social Media Monograph Links -->
-<div class="border-t border-outline-variant/20 pt-4 flex items-center justify-between">
+<div class="border-t border-outline-variant/20 pt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
 <span class="text-on-surface-variant uppercase font-label-caps-sm tracking-wider">Publications:</span>
-<div class="flex items-center space-x-4 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+<div class="flex flex-wrap gap-x-3 gap-y-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
 <a class="hover:text-secondary transition-colors" href="#">Instagram</a>
 <span>·</span>
 <a class="hover:text-secondary transition-colors" href="#">LinkedIn</a>
@@ -486,8 +489,8 @@
 </div>
 </main>
 <!-- Editorial Visual Interlude / Craft Aesthetic Banner -->
-<section class="w-full bg-surface-container-high border-y border-outline-variant/30 py-space-xl">
-<div class="max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<section class="w-full bg-surface-container-high border-y border-outline-variant/30 py-space-lg md:py-space-xl">
+<div class="max-w-[1920px] mx-auto px-4 sm:px-margin md:px-margin-tablet lg:px-margin-desktop">
 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
 <div class="p-6 border border-outline-variant/40 bg-surface">
 <span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.24em] block mb-2">01 / Tailoring</span>
@@ -508,7 +511,7 @@
 </div>
 </section>
 <!-- FAQ Accordion for Discerning Patrons -->
-<section class="w-full max-w-[1920px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-2xl">
+<section class="w-full max-w-[1920px] mx-auto px-4 sm:px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg md:py-space-xl lg:py-space-2xl">
 <div class="max-w-3xl mx-auto">
 <div class="text-center mb-space-lg">
 <span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-[0.26em] block mb-2">Patron Protocols</span>
@@ -518,7 +521,7 @@
 <div class="space-y-4">
 <!-- FAQ Item 1 -->
 <div class="border border-outline-variant/40 bg-surface-container-lowest">
-<button class="w-full p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-1', 'icon-1')" type="button">
+<button class="w-full p-4 sm:p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-1', 'icon-1')" type="button">
 <span class="font-title-editorial text-title-editorial text-primary pr-4">
               How does nationwide delivery work across Pakistan?
             </span>
@@ -534,7 +537,7 @@
 </div>
 <!-- FAQ Item 2 -->
 <div class="border border-outline-variant/40 bg-surface-container-lowest">
-<button class="w-full p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-2', 'icon-2')" type="button">
+<button class="w-full p-4 sm:p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-2', 'icon-2')" type="button">
 <span class="font-title-editorial text-title-editorial text-primary pr-4">
               Do you offer international shipping?
             </span>
@@ -550,7 +553,7 @@
 </div>
 <!-- FAQ Item 3 -->
 <div class="border border-outline-variant/40 bg-surface-container-lowest">
-<button class="w-full p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-3', 'icon-3')" type="button">
+<button class="w-full p-4 sm:p-6 text-left flex items-center justify-between focus:outline-none" onclick="toggleFaq('faq-3', 'icon-3')" type="button">
 <span class="font-title-editorial text-title-editorial text-primary pr-4">
               Can I customize sizing or commission a bespoke garment?
             </span>
@@ -569,7 +572,7 @@
 </section>
 <!-- Professional Luxury Footer (Shared Component Specification) -->
 <footer class="w-full bg-surface-container-low border-t border-outline-variant/40">
-<div class="w-full px-margin-tablet lg:px-margin-desktop py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
+<div class="w-full px-4 sm:px-6 lg:px-margin-desktop py-space-xl md:py-space-2xl grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mx-auto max-w-[1920px]">
 <!-- Brand & Maison Heritage -->
 <div class="md:col-span-4 space-y-4">
 <a class="inline-block" href="#">
@@ -614,7 +617,7 @@
 <!-- Sub-Footer Structural Divider -->
 <div class="md:col-span-12 border-t border-outline-variant/30 pt-8 mt-4 flex flex-col md:flex-row items-center justify-between text-outline font-label-caps-sm text-label-caps-sm">
 <p>© 2025 BINASH IMPEX HAUTE COUTURE. ALL RIGHTS RESERVED. ARCHIVAL PRESERVATION APPLIED.</p>
-<div class="flex items-center space-x-6 mt-4 md:mt-0 tracking-[0.2em] uppercase">
+<div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mt-4 md:mt-0 tracking-[0.2em] uppercase">
 <a class="hover:text-primary transition-colors" href="#">Terms of Atelier</a>
 <a class="hover:text-primary transition-colors" href="#">Ethics Registry</a>
 <a class="hover:text-primary transition-colors" href="#">Global Patents</a>
@@ -800,9 +803,14 @@
   
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileNavPanel = document.getElementById('mobile-nav-panel');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
     if (mobileMenuBtn && mobileNavPanel) {
       mobileMenuBtn.addEventListener('click', () => {
-        mobileNavPanel.classList.toggle('hidden');
+        const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+        mobileMenuBtn.setAttribute('aria-label', isExpanded ? 'Open navigation menu' : 'Close navigation menu');
+        mobileNavPanel.classList.toggle('hidden', isExpanded);
+        if (mobileMenuIcon) mobileMenuIcon.textContent = isExpanded ? 'menu' : 'close';
       });
     }
   </script>
